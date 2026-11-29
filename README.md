@@ -10,8 +10,9 @@ Live at <https://violetumleditor.github.io> — the online editor itself is at <
 |---|---|
 | `index.html`, `fr/index.html` | Product page (EN / FR) |
 | `docs/`, `fr/docs/` | User guide (EN / FR) |
-| `assets/css`, `assets/js` | Styles and the small script (mobile menu, window scaling, ad slot) |
-| `assets/img`, `assets/video` | Logo, screenshots of Violet 2.3, demo recording |
+| `about.html`, `privacy.html`, `fr/a-propos.html`, `fr/confidentialite.html` | About / contact and privacy pages (EN / FR) |
+| `assets/css`, `assets/js` | Styles and the small script (mobile menu, window scaling, ad slots, cookie choices link) |
+| `assets/img`, `assets/video` | Logo, screenshots of Violet, demo recording |
 | `ads.txt` | AdSense publisher declaration |
 | `sitemap.xml`, `robots.txt`, `404.html` | Search engines and error page |
 
@@ -19,4 +20,8 @@ Plain static HTML, no build step: GitHub Pages serves the files as they are (`.n
 
 ## Advertising
 
-The Google AdSense unit sits in a band right under the top navigation. Its publisher id and slot are in each page's `<ins class="adsbygoogle">` element. The band hides itself when no ad is served.
+The Google AdSense unit sits after the content: at the end of each documentation article, and above the download section of the home page. The about and privacy pages have none. Its publisher id and slot are in each `<ins class="adsbygoogle">` element, and the slot hides itself when no ad is served.
+
+The consent message for visitors from the EEA, the UK and Switzerland is Google's own (AdSense, *Privacy & messaging*). The *Manage cookies* link of the footer reopens it.
+
+Keep version numbers out of the pages, so that they do not go out of date with each release.

@@ -73,23 +73,11 @@ Télécharger</a>
 </div>
 </header>
 
-<!-- ============ AD BAND (option A, recommended) ============ -->
-<aside class="adband" aria-label="Publicité" style="background: #F6F3FC; border-bottom: 1px solid #ECE8F4">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px">
-<div style="width: 100%; max-width: 728px; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; color: #6B6680">
-<span style="font-weight: 600; letter-spacing: .12em">PUBLICITÉ</span>
-<span class="adnote">La publicité aide Violet à rester libre et gratuit.</span>
-</div>
-<div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
-</div>
-</aside>
-
-
 <div class="docs-wrap">
 <button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu de la documentation — Diagramme de cas d’utilisation</span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
 <div class="docs">
-<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html" aria-current="page">Diagramme de cas d’utilisation</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html" aria-current="page">Diagramme de cas d’utilisation</a></li><li><a href="/fr/docs/bpmn-diagram.html">Diagramme de processus BPMN</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
 <main id="main" class="dmain">
 <article class="article">
 <p class="crumb"><a href="/fr/docs/">Documentation</a> <span aria-hidden="true">/</span> Diagrammes</p>
@@ -101,11 +89,34 @@ Télécharger</a>
 <h2 id="tools">Les outils</h2>
 <figure class="shot"><img src="/assets/img/docs/palette-usecase.png" alt="Les outils du diagramme de cas d’utilisation" width="300" height="300" loading="lazy"></figure>
 <table><thead><tr><th>Outil</th><th>Pour</th></tr></thead><tbody><tr><td><em>Acteur</em></td><td>un utilisateur ou un système externe</td></tr><tr><td><em>Cas d’utilisation</em></td><td>un service rendu par le système à un acteur</td></tr><tr><td><em>Interaction</em></td><td>un acteur qui participe à un cas d’utilisation</td></tr><tr><td><em>«extend»</em></td><td>un cas qui précise le comportement d’un autre</td></tr><tr><td><em>«include»</em></td><td>un cas qui en appelle un autre</td></tr><tr><td><em>Généralisation</em></td><td>une version plus spécifique d’un acteur ou d’un cas</td></tr></tbody></table>
+<h2 id="purpose">À quoi sert un diagramme de cas d’utilisation&nbsp;?</h2>
+<p>Un diagramme de cas d’utilisation répond à une question simple&nbsp;: que fait le système, et pour qui&nbsp;? C’est souvent le premier diagramme d’un projet, dessiné avec les futurs utilisateurs, car il ne demande aucune connaissance technique. Chaque cas d’utilisation est un objectif qu’un acteur peut atteindre avec le système, comme <code>Passer une commande</code> ou <code>Imprimer un rapport</code>.</p>
+<h2 id="example">Exemple&nbsp;: une boutique en ligne</h2>
+<ol>
+<li>Dessinez une <em>Zone</em> et nommez-la <code>Boutique en ligne</code>&nbsp;: c’est la frontière du système.</li>
+<li>Placez deux acteurs à l’extérieur&nbsp;: <code>Client</code> à gauche et <code>Service de paiement</code> à droite. Un acteur peut être une personne ou un autre système.</li>
+<li>Dans la zone, ajoutez les cas <code>Parcourir le catalogue</code>, <code>Passer commande</code> et <code>Payer</code>.</li>
+<li>Reliez le client aux trois cas avec <em>Interaction</em>, et le service de paiement à <code>Payer</code>.</li>
+<li>Tracez un <em>«include»</em> de <code>Passer commande</code> vers <code>Payer</code>&nbsp;: toute commande comprend un paiement.</li>
+</ol>
+<h2 id="include-extend">«include» ou «extend»&nbsp;?</h2>
+<ul>
+<li><strong>«include»</strong>&nbsp;: le premier cas fait toujours appel au second. Servez-vous-en pour partager une étape entre plusieurs cas, comme <code>Se connecter</code>.</li>
+<li><strong>«extend»</strong>&nbsp;: le second cas ajoute un comportement facultatif au premier, dans certaines situations seulement. Par exemple, <code>Saisir un code promo</code> étend <code>Payer</code>.</li>
+</ul>
+<p>En cas de doute, préférez un cas simple&nbsp;: un diagramme encombré de flèches «include» et «extend» se lit moins bien qu’une liste d’objectifs clairs.</p>
+<h2 id="tips">Conseils</h2>
+<ul>
+<li>Nommez les cas avec un verbe, du point de vue de l’acteur&nbsp;: <code>Suivre mon colis</code>, pas <code>Base des colis</code>.</li>
+<li>Restez au niveau des objectifs. Le détail de chaque cas a sa place dans une description textuelle ou un <a href="/fr/docs/activity-diagram.html">diagramme d’activité</a>.</li>
+<li>Utilisez la <em>Généralisation</em> entre acteurs quand l’un peut faire tout ce que fait l’autre, et plus&nbsp;: un <code>Administrateur</code> est un <code>Utilisateur</code> particulier.</li>
+</ul>
+<aside class="adslot" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span><span class="adnote">Les annonces aident à garder Violet libre et gratuit.</span></div><div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside>
 
-<nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/object-diagram.html"><span>← Précédent</span><strong>Diagramme d’objets</strong></a><a class="pn next" href="/fr/docs/shortcuts.html"><span>Suivant →</span><strong>Raccourcis clavier</strong></a></nav>
+<nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/object-diagram.html"><span>← Précédent</span><strong>Diagramme d’objets</strong></a><a class="pn next" href="/fr/docs/bpmn-diagram.html"><span>Suivant →</span><strong>Diagramme de processus BPMN</strong></a></nav>
 <p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/docs/use-case-diagram.html">Modifier cette page sur GitHub</a></p>
 </article>
-<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#tools">Les outils</a></li></ul></nav>
+<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#tools">Les outils</a></li><li><a href="#purpose">À quoi sert un diagramme de cas d’utilisation ?</a></li><li><a href="#example">Exemple : une boutique en ligne</a></li><li><a href="#include-extend">«include» ou «extend» ?</a></li><li><a href="#tips">Conseils</a></li></ul></nav>
 </main>
 </div>
 </div>
@@ -115,15 +126,15 @@ Télécharger</a>
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et les développeurs.</p>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
 </div>
 <nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product" style="color: #BEB8D3">Lancer en ligne</a></nav>
-<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
 <nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
 </div>
 <div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
 <span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
-<span>Hébergé sur GitHub Pages</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
 </div>
 </div>
 </footer>

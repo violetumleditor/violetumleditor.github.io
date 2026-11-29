@@ -39,13 +39,25 @@
     else window.addEventListener('resize', fit);
   }
 
-  // Hide the ad band when no ad is served (blocked, unfilled or site not approved yet)
-  var band = document.querySelector('.adband');
-  if (band) {
+  // Hide the ad slots where no ad is served (blocked, unfilled or site not approved yet)
+  var slots = document.querySelectorAll('.adslot');
+  if (slots.length) {
     window.setTimeout(function () {
-      var ins = band.querySelector('ins.adsbygoogle');
-      var filled = ins && (ins.getAttribute('data-ad-status') === 'filled' || ins.querySelector('iframe'));
-      if (!filled) band.classList.add('ad-hidden');
+      Array.prototype.forEach.call(slots, function (slot) {
+        var ins = slot.querySelector('ins.adsbygoogle');
+        var filled = ins && (ins.getAttribute('data-ad-status') === 'filled' || ins.querySelector('iframe'));
+        if (!filled) slot.classList.add('ad-hidden');
+      });
     }, 6000);
   }
+
+  // "Manage cookies": reopens the consent message of Google's consent management platform
+  Array.prototype.forEach.call(document.querySelectorAll('.cmp-open'), function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.googlefc = window.googlefc || {};
+      window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+      window.googlefc.callbackQueue.push({ CONSENT_DATA_READY: function () { window.googlefc.showRevocationMessage(); } });
+    });
+  });
 })();

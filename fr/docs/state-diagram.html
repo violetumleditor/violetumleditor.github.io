@@ -73,39 +73,73 @@ Télécharger</a>
 </div>
 </header>
 
-<!-- ============ AD BAND (option A, recommended) ============ -->
-<aside class="adband" aria-label="Publicité" style="background: #F6F3FC; border-bottom: 1px solid #ECE8F4">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px">
-<div style="width: 100%; max-width: 728px; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; color: #6B6680">
-<span style="font-weight: 600; letter-spacing: .12em">PUBLICITÉ</span>
-<span class="adnote">La publicité aide Violet à rester libre et gratuit.</span>
-</div>
-<div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
-</div>
-</aside>
-
-
 <div class="docs-wrap">
 <button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu de la documentation — Diagramme d’états</span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
 <div class="docs">
-<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html" aria-current="page">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html" aria-current="page">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li><li><a href="/fr/docs/bpmn-diagram.html">Diagramme de processus BPMN</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
 <main id="main" class="dmain">
 <article class="article">
 <p class="crumb"><a href="/fr/docs/">Documentation</a> <span aria-hidden="true">/</span> Diagrammes</p>
 <h1>Diagramme d’états</h1>
-<p class="lead">États et transitions au fil du cycle de vie d’un objet.</p>
-
-<p>Créez-en un avec <em>Fichier › Nouveau › Diagramme UML › Vue dynamique › Diagramme d’états</em>. Les fichiers portent l’extension <code>.state.violet.html</code>.</p>
-<p>Posez les états, puis reliez-les par des transitions <em>Evènement / Action</em>. Sélectionnez une transition et tapez pour écrire son étiquette, par exemple <code>payer / envoyerFacture()</code>.</p>
+<p class="lead">Décrire les étapes de la vie d’un objet et les évènements qui le font passer de l’une à l’autre.</p>
+<h2 id="purpose">À quoi sert un diagramme d’états&nbsp;?</h2>
+<p>Certains objets se comportent différemment selon leur situation. Une commande en attente de paiement peut être annulée sans frais, une commande expédiée ne peut plus l’être. Un ticket de support peut être rouvert s’il est résolu, mais pas s’il est archivé. Le diagramme d’états (appelé aussi machine à états en UML) rend ces règles visibles d’un coup d’œil&nbsp;: chaque <em>état</em> est une boîte, chaque <em>transition</em> est une flèche étiquetée par l’évènement qui la déclenche.</p>
+<p>On l’utilise pour modéliser un objet métier (commande, contrat, dossier), l’écran d’une application qui change de mode, un protocole réseau ou un automate en cours d’informatique. Si vous vous demandez «&nbsp;que se passe-t-il si cet évènement arrive maintenant&nbsp;?&nbsp;», c’est le bon diagramme.</p>
+<h2 id="create">Créer le diagramme</h2>
+<p>Créez-en un avec <em>Fichier › Nouveau › Diagramme UML › Vue dynamique › Diagramme d’états</em>. Les fichiers portent l’extension <code>.state.violet.html</code>&nbsp;: ils s’ouvrent dans n’importe quel navigateur pour afficher l’image, et dans Violet pour être modifiés.</p>
 <h2 id="tools">Les outils</h2>
 <figure class="shot"><img src="/assets/img/docs/palette-state.png" alt="Les outils du diagramme d’états" width="300" height="190" loading="lazy"></figure>
-<table><thead><tr><th>Outil</th><th>Pour</th></tr></thead><tbody><tr><td><em>Début du scénario</em></td><td>l’état initial</td></tr><tr><td><em>Etat</em></td><td>un état de l’objet</td></tr><tr><td><em>Fin du scénario</em></td><td>l’état final</td></tr><tr><td><em>Evènement / Action</em></td><td>une transition, étiquetée par son évènement et son action</td></tr></tbody></table>
+<table><thead><tr><th>Outil</th><th>Pour</th></tr></thead><tbody><tr><td><em>Début du scénario</em></td><td>l’état initial, par lequel l’objet commence sa vie (un seul par diagramme)</td></tr><tr><td><em>Etat</em></td><td>une situation stable de l’objet, nommée par un adjectif ou un participe&nbsp;: <code>Payée</code>, <code>Expédiée</code></td></tr><tr><td><em>Fin du scénario</em></td><td>l’état final, quand l’objet a terminé sa vie (il peut y en avoir plusieurs)</td></tr><tr><td><em>Evènement / Action</em></td><td>une transition, étiquetée par son évènement et, si besoin, l’action exécutée au passage</td></tr></tbody></table>
+<h2 id="example">Exemple pas à pas&nbsp;: le cycle de vie d’une commande</h2>
+<p>Modélisons une commande passée sur une boutique en ligne. Elle est d’abord en attente de paiement, puis payée, expédiée et enfin livrée. Le client peut l’annuler tant qu’elle n’est pas partie&nbsp;; si elle est déjà payée, il est remboursé.</p>
+<ol>
+<li>Posez un <em>Début du scénario</em> à gauche, puis quatre <em>Etat</em> sur une ligne&nbsp;: <code>En attente de paiement</code>, <code>Payée</code>, <code>Expédiée</code>, <code>Livrée</code>. Tapez directement sur un état sélectionné pour le renommer.</li>
+<li>Reliez-les avec l’outil <em>Evènement / Action</em>. Sélectionnez chaque flèche et tapez son étiquette&nbsp;: <code>payer / envoyerFacture()</code>, <code>expédier / notifierClient()</code>, <code>livrer</code>.</li>
+<li>Ajoutez un état <code>Annulée</code> sous la ligne, et deux transitions vers lui&nbsp;: <code>annuler</code> depuis l’attente de paiement, <code>annuler / rembourser()</code> depuis l’état payé.</li>
+<li>Terminez par une <em>Fin du scénario</em> après <code>Livrée</code> et après <code>Annulée</code>.</li>
+<li>Enregistrez avec <kbd>Ctrl</kbd>+<kbd>S</kbd>, puis exportez en PNG ou en PDF pour l’insérer dans un rapport.</li>
+</ol>
+<div class="diagram"><svg viewBox="0 0 820 250" role="img" aria-labelledby="sdt" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">
+<title id="sdt">Diagramme d’états d’une commande en ligne</title>
+<defs><marker id="sah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1A1530" stroke-width="1.4"/></marker></defs>
+<g stroke="#1A1530" stroke-width="1.4" fill="none" marker-end="url(#sah)">
+<line x1="25" y1="70" x2="45" y2="70"/><line x1="216" y1="70" x2="325" y2="70"/><line x1="426" y1="70" x2="545" y2="70"/><line x1="646" y1="70" x2="705" y2="70"/>
+<polyline points="131,92 131,212 315,212"/><line x1="376" y1="92" x2="376" y2="189"/><line x1="436" y1="212" x2="468" y2="212"/><line x1="746" y1="92" x2="746" y2="149"/>
+</g>
+<circle cx="16" cy="70" r="9" fill="#1A1530"/>
+<g fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.6"><rect x="46" y="48" width="170" height="44" rx="14"/><rect x="326" y="48" width="100" height="44" rx="14"/><rect x="546" y="48" width="100" height="44" rx="14"/><rect x="706" y="48" width="80" height="44" rx="14"/><rect x="316" y="190" width="120" height="44" rx="14"/></g>
+<g fill="#FFFFFF" stroke="#1A1530" stroke-width="1.4"><circle cx="480" cy="212" r="11"/><circle cx="746" cy="161" r="11"/></g>
+<g fill="#1A1530"><circle cx="480" cy="212" r="6"/><circle cx="746" cy="161" r="6"/></g>
+<g fill="#1A1530" font-size="13.5" font-weight="600" text-anchor="middle"><text x="131" y="75">En attente de paiement</text><text x="376" y="75">Payée</text><text x="596" y="75">Expédiée</text><text x="746" y="75">Livrée</text><text x="376" y="217">Annulée</text></g>
+<g fill="#4C1D95" font-size="11.5" font-family="JetBrains Mono, monospace" text-anchor="middle">
+<text x="266" y="44">payer /</text><text x="266" y="60">envoyerFacture()</text><text x="486" y="44">expédier /</text><text x="486" y="60">notifierClient()</text><text x="676" y="60">livrer</text><text x="222" y="204">annuler</text>
+<text x="386" y="140" text-anchor="start">annuler /</text><text x="386" y="156" text-anchor="start">rembourser()</text></g>
+</svg></div>
+<p class="figcap">Le résultat&nbsp;: on voit tout de suite qu’une commande expédiée ne peut plus être annulée, puisqu’aucune flèche <code>annuler</code> ne part de <code>Expédiée</code>.</p>
+<h2 id="labels">Écrire de bonnes transitions</h2>
+<p>En UML, l’étiquette complète d’une transition s’écrit <code>évènement [condition] / action</code>. Les trois parties sont facultatives, et Violet accepte le texte librement&nbsp;:</p>
+<ul>
+<li><strong>L’évènement</strong> est ce qui arrive à l’objet&nbsp;: <code>payer</code>, <code>délaiDépassé</code>, <code>clicSurValider</code>.</li>
+<li><strong>La condition</strong>, entre crochets, filtre la transition&nbsp;: <code>payer [montant ≥ total]</code>. Deux flèches peuvent partir du même état sur le même évènement si leurs conditions s’excluent.</li>
+<li><strong>L’action</strong>, après la barre oblique, est ce que le système fait au passage&nbsp;: <code>/ envoyerFacture()</code>.</li>
+</ul>
+<div class="callout callout-tip">Astuce&nbsp;: gardez les étiquettes courtes. Si une action demande plusieurs lignes d’explication, ajoutez une <em>Note</em> reliée à la transition plutôt que d’allonger la flèche.</div>
+<h2 id="mistakes">Erreurs fréquentes</h2>
+<ul>
+<li><strong>Nommer un état comme une action.</strong> «&nbsp;Payer&nbsp;» est un évènement&nbsp;; l’état qui suit s’appelle «&nbsp;Payée&nbsp;». Un état décrit une situation qui dure.</li>
+<li><strong>Oublier les chemins d’échec.</strong> Annulation, expiration, erreur de paiement&nbsp;: ce sont souvent eux qui posent problème dans le code.</li>
+<li><strong>Laisser un état sans sortie.</strong> À part les états finaux, chaque état doit avoir au moins une transition sortante, sinon l’objet reste bloqué.</li>
+<li><strong>Tout mettre dans un seul diagramme.</strong> Un diagramme par objet. Si deux objets évoluent ensemble, un diagramme de séquence montre mieux leurs échanges.</li>
+</ul>
+<h2 id="vs-activity">Diagramme d’états ou d’activité&nbsp;?</h2>
+<p>Les deux ont des flèches et des boîtes arrondies, mais ils ne répondent pas à la même question. Le <a href="/fr/docs/activity-diagram.html">diagramme d’activité</a> décrit un <em>déroulement</em>&nbsp;: les étapes d’un traitement, dans l’ordre, avec ses décisions. Le diagramme d’états décrit un <em>objet</em>&nbsp;: dans quelles situations il peut se trouver et ce qui le fait changer. Pour «&nbsp;comment traiter une commande&nbsp;», choisissez l’activité&nbsp;; pour «&nbsp;que peut-il arriver à une commande&nbsp;», choisissez les états.</p>
+<aside class="adslot" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span><span class="adnote">Les annonces aident à garder Violet libre et gratuit.</span></div><div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside>
 
 <nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/activity-diagram.html"><span>← Précédent</span><strong>Diagramme d’activité</strong></a><a class="pn next" href="/fr/docs/object-diagram.html"><span>Suivant →</span><strong>Diagramme d’objets</strong></a></nav>
 <p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/docs/state-diagram.html">Modifier cette page sur GitHub</a></p>
 </article>
-<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#tools">Les outils</a></li></ul></nav>
+<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#purpose">À quoi sert un diagramme d’états ?</a></li><li><a href="#create">Créer le diagramme</a></li><li><a href="#tools">Les outils</a></li><li><a href="#example">Exemple pas à pas : le cycle de vie d’une commande</a></li><li><a href="#labels">Écrire de bonnes transitions</a></li><li><a href="#mistakes">Erreurs fréquentes</a></li><li><a href="#vs-activity">Diagramme d’états ou d’activité ?</a></li></ul></nav>
 </main>
 </div>
 </div>
@@ -115,15 +149,15 @@ Télécharger</a>
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et les développeurs.</p>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
 </div>
 <nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product" style="color: #BEB8D3">Lancer en ligne</a></nav>
-<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
 <nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
 </div>
 <div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
 <span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
-<span>Hébergé sur GitHub Pages</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
 </div>
 </div>
 </footer>
