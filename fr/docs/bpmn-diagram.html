@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagramme de processus BPMN — Documentation Violet</title>
+<meta name="description" content="Des processus métier partagés entre participants, avec tâches, évènements, décisions et messages.">
+<link rel="canonical" href="https://violetumleditor.github.io/fr/docs/bpmn-diagram.html">
+<link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/bpmn-diagram.html">
+<link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/bpmn-diagram.html">
+<link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/bpmn-diagram.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diagramme de processus BPMN — Documentation Violet">
+<meta property="og:description" content="Des processus métier partagés entre participants, avec tâches, évènements, décisions et messages.">
+<meta property="og:url" content="https://violetumleditor.github.io/fr/docs/bpmn-diagram.html">
+<meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6C4EBE">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/docs.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="page">
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 5; border-bottom: 1px solid #ECE8F4; background: #FBFAFD">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; gap: 32px">
+<a href="/fr/" class="brandlink" style="display: flex; align-items: center; gap: 10px; color: #1A1530; flex-shrink: 0">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+<span class="brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; white-space: nowrap">Violet <span style="font-weight: 500">UML Editor</span></span>
+</a>
+<div class="nl" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; flex-grow: 1">
+<a class="navlink" href="/fr/#diagrams">Diagrammes</a>
+<a class="navlink" href="/fr/#features">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" aria-current="page" style="color:#6C4EBE;font-weight:600">Documentation</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+GitHub</a>
+</div>
+<span class="sp" style="flex-grow: 1; display: none"></span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div role="group" aria-label="Langue" style="display: flex; padding: 3px; border-radius: 10px; background: #EFEBF8">
+<a href="/docs/bpmn-diagram.html" hreflang="en" lang="en" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: transparent; color: #5B5671; box-shadow: none">EN</a><a href="#" hreflang="fr" lang="fr" aria-current="true" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: #FFFFFF; color: #1A1530; box-shadow: 0 1px 2px rgba(40,20,90,.18)">FR</a>
+</div>
+<a class="cta2" href="https://violetumleditor.github.io/product" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px; background: #FFFFFF; white-space: nowrap">Lancer en ligne</a>
+<a class="cta1" href="https://sourceforge.net/projects/violet/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px; white-space: nowrap">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+Télécharger</a>
+<button type="button" class="burger" id="burger" aria-controls="mmenu" aria-expanded="false" aria-label="Ouvrir le menu" style="display: none; width: 44px; height: 44px; border: 1px solid #D9D3EA; border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; color: #1A1530">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</nav>
+<div id="mmenu" hidden class="mmenu" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-bottom: 1px solid #ECE8F4; box-shadow: 0 24px 40px -24px rgba(40,20,90,.3); padding: 12px 24px 24px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
+<a class="navlink" href="/fr/#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrammes</a>
+<a class="navlink" href="/fr/#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — code source</a>
+<a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — site web</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+<a href="https://violetumleditor.github.io/product" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px">Lancer en ligne</a>
+<a href="https://sourceforge.net/projects/violet/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px">Télécharger</a>
+</div>
+</div>
+</header>
+
+<div class="docs-wrap">
+<button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu de la documentation — Diagramme de processus BPMN</span>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+<div class="docs">
+<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li><li><a href="/fr/docs/bpmn-diagram.html" aria-current="page">Diagramme de processus BPMN</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<main id="main" class="dmain">
+<article class="article">
+<p class="crumb"><a href="/fr/docs/">Documentation</a> <span aria-hidden="true">/</span> Diagrammes</p>
+<h1>Diagramme de processus BPMN</h1>
+<p class="lead">Décrire un processus métier&nbsp;: qui fait quoi, dans quel ordre, et ce que les participants s’envoient.</p>
+<h2 id="purpose">À quoi sert un diagramme de processus BPMN&nbsp;?</h2>
+<p>BPMN (Business Process Model and Notation) est la notation standard des processus métier. Là où UML décrit un logiciel, BPMN décrit comment le travail circule dans une organisation&nbsp;: traiter une commande, valider une note de frais, accueillir un nouveau salarié, répondre à une réclamation. Responsables, analystes et développeurs savent tous le lire&nbsp;: c’est un langage commun entre les métiers et les équipes techniques.</p>
+<p>Violet propose le cœur de BPMN&nbsp;: les éléments nécessaires pour des cartes de processus claires, sans la centaine de symboles du standard complet.</p>
+<h2 id="create">Créer le diagramme</h2>
+<p>Créez-en un avec <em>Fichier › Nouveau › BPMN › Diagramme de processus</em>. Les fichiers portent l’extension <code>.bpmn.violet.html</code>.</p>
+<h2 id="tools">Les outils</h2>
+<table><thead><tr><th>Outil</th><th>Pour</th></tr></thead><tbody>
+<tr><td><em>Début</em></td><td>le départ du processus. Son déclencheur peut être aucun, un message, un minuteur, un signal ou une condition</td></tr>
+<tr><td><em>Tâche</em></td><td>une unité de travail. Son type peut être standard, utilisateur, manuelle, service, script, envoi, réception ou règle métier</td></tr>
+<tr><td><em>Décision</em></td><td>une passerelle qui sépare ou réunit le flux&nbsp;: exclusive (OU exclusif), parallèle (ET), inclusive (OU) ou événementielle</td></tr>
+<tr><td><em>Fin</em></td><td>la fin du processus. Son résultat peut être aucun, un message, un signal, une erreur ou un arrêt total</td></tr>
+<tr><td><em>Participant</em></td><td>un bassin&nbsp;: une entreprise, un service ou une personne qui prend part au processus, éventuellement découpé en couloirs</td></tr>
+<tr><td><em>Enchaînement</em></td><td>un flux de séquence, l’ordre des étapes au sein d’un même participant (normal, ou minuteur quand l’étape suivante attend)</td></tr>
+<tr><td><em>Message</em></td><td>un flux de messages, ce qu’un participant envoie à un autre (trait en pointillés)</td></tr>
+</tbody></table>
+<p>Le type de chaque début, tâche, décision ou fin se choisit dans ses propriétés&nbsp;: sélectionnez l’élément et cliquez sur son bouton crayon. Le symbole dessiné dans la forme change en conséquence.</p>
+<h2 id="example">Exemple pas à pas&nbsp;: traiter une commande</h2>
+<ol>
+<li>Dessinez deux <em>Participant</em>&nbsp;: un étroit en haut nommé <code>Client</code>, et un grand en dessous nommé <code>Boutique</code>. Dans les propriétés de la boutique, écrivez deux couloirs, un par ligne&nbsp;: <code>Ventes</code> et <code>Entrepôt</code>.</li>
+<li>Dans le couloir Ventes, ajoutez un <em>Début</em> avec le déclencheur <em>Message</em>, puis une <em>Tâche</em> <code>Vérifier la commande</code> et une <em>Décision</em> exclusive.</li>
+<li>Depuis la décision, tracez un enchaînement vers une tâche <code>Refuser la commande</code> étiqueté <code>[refusée]</code>, suivie d’une <em>Fin</em>.</li>
+<li>Tracez un second enchaînement étiqueté <code>[acceptée]</code> qui descend dans le couloir Entrepôt, vers <code>Préparer le colis</code>, puis <code>Expédier le colis</code> et une <em>Fin</em>.</li>
+<li>Enfin, tracez des liens <em>Message</em> entre les deux participants&nbsp;: <code>commande</code> du client vers le début, <code>refus</code> depuis <code>Refuser la commande</code> et <code>colis</code> depuis <code>Expédier le colis</code> vers le client.</li>
+</ol>
+<div class="diagram"><svg viewBox="0 0 860 370" role="img" aria-labelledby="bpt" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">
+<title id="bpt">Diagramme BPMN d’une commande traitée par une boutique</title>
+<defs>
+<marker id="bsq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1A1530"/></marker>
+<marker id="bmo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FFFFFF" stroke="#1A1530" stroke-width="1.2"/></marker>
+<marker id="bms" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7"><circle cx="5" cy="5" r="4" fill="#FFFFFF" stroke="#1A1530" stroke-width="1.2"/></marker>
+</defs>
+<g fill="#FFFFFF" stroke="#1A1530" stroke-width="1.4">
+<rect x="10" y="10" width="840" height="66"/><line x1="40" y1="10" x2="40" y2="76"/>
+<rect x="10" y="100" width="840" height="260"/><line x1="40" y1="100" x2="40" y2="360"/><line x1="70" y1="100" x2="70" y2="360"/><line x1="40" y1="230" x2="850" y2="230"/>
+</g>
+<g fill="#1A1530" font-size="12.5" font-weight="700" text-anchor="middle">
+<text transform="translate(29 43) rotate(-90)">Client</text><text transform="translate(29 230) rotate(-90)">Boutique</text></g>
+<g fill="#1A1530" font-size="12" font-weight="600" text-anchor="middle">
+<text transform="translate(59 165) rotate(-90)">Ventes</text><text transform="translate(59 295) rotate(-90)">Entrepôt</text></g>
+<g fill="none" stroke="#1A1530" stroke-width="1.4" marker-end="url(#bsq)">
+<line x1="119" y1="165" x2="149" y2="165"/><line x1="260" y1="165" x2="288" y2="165"/><line x1="332" y1="165" x2="399" y2="165"/><line x1="510" y1="165" x2="547" y2="165"/>
+<polyline points="310,187 310,295 399,295"/><line x1="510" y1="295" x2="569" y2="295"/><line x1="680" y1="295" x2="725" y2="295"/>
+</g>
+<g fill="none" stroke="#1A1530" stroke-width="1.3" stroke-dasharray="6 4" marker-start="url(#bms)" marker-end="url(#bmo)">
+<line x1="105" y1="78" x2="105" y2="149"/><line x1="455" y1="138" x2="455" y2="79"/><line x1="625" y1="268" x2="625" y2="79"/>
+</g>
+<g fill="#FFFFFF" stroke="#1A1530" stroke-width="1.4"><circle cx="105" cy="165" r="14"/></g>
+<rect x="97" y="159" width="16" height="11" fill="none" stroke="#1A1530" stroke-width="1.1"/><polyline points="97,159 105,165 113,159" fill="none" stroke="#1A1530" stroke-width="1.1"/>
+<g fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.6">
+<rect x="150" y="140" width="110" height="50" rx="10"/><rect x="400" y="140" width="110" height="50" rx="10"/><rect x="400" y="270" width="110" height="50" rx="10"/><rect x="570" y="270" width="110" height="50" rx="10"/></g>
+<polygon points="310,143 332,165 310,187 288,165" fill="#FFFFFF" stroke="#1A1530" stroke-width="1.4"/>
+<path d="M303 158 L317 172 M317 158 L303 172" stroke="#1A1530" stroke-width="2.2"/>
+<g fill="#FFFFFF" stroke="#1A1530" stroke-width="3.2"><circle cx="562" cy="165" r="13"/><circle cx="740" cy="295" r="13"/></g>
+<g fill="#1A1530" font-size="12" font-weight="600" text-anchor="middle">
+<text x="205" y="169">Vérifier</text><text x="455" y="169">Refuser</text><text x="455" y="299">Préparer colis</text><text x="625" y="299">Expédier colis</text></g>
+<g fill="#4C1D95" font-size="11" font-family="JetBrains Mono, monospace">
+<text x="340" y="157">[refusée]</text><text x="318" y="250">[acceptée]</text>
+<text x="113" y="100">commande</text><text x="463" y="100">refus</text><text x="633" y="100">colis</text></g>
+</svg></div>
+<p class="figcap">On voit d’un coup d’œil qui fait quoi&nbsp;: les ventes décident, l’entrepôt expédie, et le client ne voit passer que des messages.</p>
+<h2 id="pools">Participants et couloirs</h2>
+<p>Un participant se comporte comme une zone de regroupement&nbsp;: glissez-y des tâches et des évènements, ils se déplacent avec lui. Chaque ligne de sa propriété <em>couloirs</em> ajoute une bande horizontale avec son propre titre, pour un rôle ou une équipe. Les couloirs se partagent d’abord la hauteur à parts égales&nbsp;; faites glisser la ligne entre deux couloirs pour les redimensionner. Leurs proportions sont conservées quand vous redimensionnez le participant.</p>
+<h2 id="flows">Enchaînements et messages</h2>
+<p>La différence compte en BPMN, et Violet la fait respecter. Un <strong>enchaînement</strong> (trait plein) relie deux étapes d’un même participant&nbsp;: c’est l’ordre du travail. Un <strong>message</strong> (trait en pointillés) va d’un participant à un autre&nbsp;: c’est une communication, comme un e-mail, un formulaire ou un colis. Quand vous reliez deux éléments, Violet propose un enchaînement au sein d’un participant et un message entre deux participants.</p>
+<h2 id="tips">Conseils</h2>
+<ul>
+<li>Nommez les tâches avec un verbe et un complément&nbsp;: <code>Vérifier la commande</code>, <code>Envoyer la facture</code>.</li>
+<li>Étiquetez les branches qui sortent d’une décision exclusive, pour que le lecteur sache quand chaque chemin est pris.</li>
+<li>Dessinez d’abord le chemin nominal, de gauche à droite, puis ajoutez les exceptions.</li>
+<li>Un processus par diagramme. Si une tâche cache tout un processus, décrivez-le dans un diagramme à part.</li>
+<li>Pour la logique interne d’un programme plutôt que celle d’une organisation, préférez le <a href="/fr/docs/activity-diagram.html">diagramme d’activité</a> UML.</li>
+</ul>
+<aside class="adslot" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span><span class="adnote">Les annonces aident à garder Violet libre et gratuit.</span></div><div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside>
+
+<nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/use-case-diagram.html"><span>← Précédent</span><strong>Diagramme de cas d’utilisation</strong></a><a class="pn next" href="/fr/docs/shortcuts.html"><span>Suivant →</span><strong>Raccourcis clavier</strong></a></nav>
+<p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/docs/bpmn-diagram.html">Modifier cette page sur GitHub</a></p>
+</article>
+<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#purpose">À quoi sert un diagramme de processus BPMN ?</a></li><li><a href="#create">Créer le diagramme</a></li><li><a href="#tools">Les outils</a></li><li><a href="#example">Exemple pas à pas : traiter une commande</a></li><li><a href="#pools">Participants et couloirs</a></li><li><a href="#flows">Enchaînements et messages</a></li><li><a href="#tips">Conseils</a></li></ul></nav>
+</main>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer style="background: #0F0C1F; color: #BEB8D3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
+</div>
+<nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product" style="color: #BEB8D3">Lancer en ligne</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
+</div>
+<div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
+<span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

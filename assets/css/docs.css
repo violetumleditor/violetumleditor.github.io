@@ -51,3 +51,9 @@
   .dmain{padding-top:24px}
   .article h1{font-size:34px}
 }
+/* Example diagrams drawn in SVG */
+.diagram{margin:8px 0 8px;padding:20px 16px;border:1px solid #E6E1F0;border-radius:12px;background:#FFFFFF;overflow-x:auto}
+.diagram svg{display:block;width:100%;min-width:620px;height:auto}
+.figcap{margin:0 0 24px;font-size:13.5px;color:#5B5671}
+/* About and privacy pages: no side menu */
+.dmain.legal{justify-content:center}

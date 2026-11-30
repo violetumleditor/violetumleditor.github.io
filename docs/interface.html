@@ -73,30 +73,18 @@ Download</a>
 </div>
 </header>
 
-<!-- ============ AD BAND (option A, recommended) ============ -->
-<aside class="adband" aria-label="Advertisement" style="background: #F6F3FC; border-bottom: 1px solid #ECE8F4">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px">
-<div style="width: 100%; max-width: 728px; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; color: #6B6680">
-<span style="font-weight: 600; letter-spacing: .12em">ADVERTISEMENT</span>
-<span class="adnote">Ads help keep Violet free and open source.</span>
-</div>
-<div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
-</div>
-</aside>
-
-
 <div class="docs-wrap">
 <button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Documentation menu — The interface</span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
 <div class="docs">
-<nav class="dside" id="dside" aria-label="Documentation menu"><div class="sgroup"><p class="sgtitle">Getting started</p><ul><li><a href="/docs/index.html">Introduction</a></li><li><a href="/docs/online.html">Use Violet online</a></li><li><a href="/docs/install.html">Install on your desktop</a></li></ul></div><div class="sgroup"><p class="sgtitle">Using Violet</p><ul><li><a href="/docs/interface.html" aria-current="page">The interface</a></li><li><a href="/docs/elements.html">Adding elements</a></li><li><a href="/docs/links.html">Linking elements</a></li><li><a href="/docs/properties.html">Editing properties</a></li><li><a href="/docs/files.html">Files and storage</a></li><li><a href="/docs/print-export.html">Print and export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrams</p><ul><li><a href="/docs/class-diagram.html">Class diagram</a></li><li><a href="/docs/sequence-diagram.html">Sequence diagram</a></li><li><a href="/docs/activity-diagram.html">Activity diagram</a></li><li><a href="/docs/state-diagram.html">State diagram</a></li><li><a href="/docs/object-diagram.html">Object diagram</a></li><li><a href="/docs/use-case-diagram.html">Use case diagram</a></li></ul></div><div class="sgroup"><p class="sgtitle">Help</p><ul><li><a href="/docs/shortcuts.html">Keyboard shortcuts</a></li><li><a href="/docs/faq.html">FAQ</a></li></ul></div></nav>
+<nav class="dside" id="dside" aria-label="Documentation menu"><div class="sgroup"><p class="sgtitle">Getting started</p><ul><li><a href="/docs/index.html">Introduction</a></li><li><a href="/docs/online.html">Use Violet online</a></li><li><a href="/docs/install.html">Install on your desktop</a></li></ul></div><div class="sgroup"><p class="sgtitle">Using Violet</p><ul><li><a href="/docs/interface.html" aria-current="page">The interface</a></li><li><a href="/docs/elements.html">Adding elements</a></li><li><a href="/docs/links.html">Linking elements</a></li><li><a href="/docs/properties.html">Editing properties</a></li><li><a href="/docs/files.html">Files and storage</a></li><li><a href="/docs/print-export.html">Print and export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrams</p><ul><li><a href="/docs/class-diagram.html">Class diagram</a></li><li><a href="/docs/sequence-diagram.html">Sequence diagram</a></li><li><a href="/docs/activity-diagram.html">Activity diagram</a></li><li><a href="/docs/state-diagram.html">State diagram</a></li><li><a href="/docs/object-diagram.html">Object diagram</a></li><li><a href="/docs/use-case-diagram.html">Use case diagram</a></li><li><a href="/docs/bpmn-diagram.html">BPMN process diagram</a></li></ul></div><div class="sgroup"><p class="sgtitle">Help</p><ul><li><a href="/docs/shortcuts.html">Keyboard shortcuts</a></li><li><a href="/docs/faq.html">FAQ</a></li></ul></div></nav>
 <main id="main" class="dmain">
 <article class="article">
 <p class="crumb"><a href="/docs/">Documentation</a> <span aria-hidden="true">/</span> Using Violet</p>
 <h1>The interface</h1>
 <p class="lead">The top bar, the tool panel and the canvas.</p>
 
-<figure class="shot"><img src="/assets/img/docs/interface.png" alt="The Violet 2.3 window with an empty class diagram" width="1280" height="800" loading="lazy"></figure>
+<figure class="shot"><img src="/assets/img/docs/interface.png" alt="The Violet window with an empty class diagram" width="1280" height="800" loading="lazy"></figure>
 <h2 id="topbar">The top bar</h2>
 <p>The violet bar holds the menus (<em>File</em>, <em>Edit</em>, <em>View</em>, <em>Document</em>, <em>Help</em>), the name of the current diagram and quick buttons:</p>
 <ul>
@@ -119,11 +107,25 @@ Download</a>
 <p>The canvas is where you draw. Hold <kbd>Ctrl</kbd> and use the mouse wheel to zoom; hold <kbd>Ctrl</kbd> and drag an empty spot to move the view (or double-click an empty spot and drag without releasing).</p>
 <h2 id="document">Several diagrams at once</h2>
 <p>You can keep several diagrams open. The <em>Document</em> menu lists them, lets you switch between them and <em>Close all</em>.</p>
+<h2 id="themes">Light and dark themes</h2>
+<p>The theme button in the top bar switches between a light and a dark interface. The canvas follows the theme too, which is easier on the eyes in a dark room or during a long session.</p>
+<h2 id="small-screens">Small screens and touch</h2>
+<p>The interface adapts to the space it has. Below about 1000 pixels wide, the tool panel folds into a narrow rail of icons; toolbar buttons that no longer fit move into a <em>⋯</em> menu; on a phone, all the menus gather behind a single menu button. Every action stays reachable with a finger: tap to select, drag an empty spot to move the view, and use the round buttons around the selection to edit or link.</p>
+<h2 id="languages">Interface language</h2>
+<p>Violet speaks English, French and German. It picks the language of your system or browser when it starts; there is nothing to configure.</p>
+<h2 id="tips">Tips to work faster</h2>
+<ul>
+<li>Type a few letters in <em>Search a tool</em> instead of looking for a tool: the panel keeps only the matching ones.</li>
+<li>Hide the tool panel with its edge tab when you present a diagram, and use full screen.</li>
+<li>Right-click an element for its context menu, or the canvas to go back to the <em>Select</em> tool.</li>
+<li>Learn a handful of <a href="/docs/shortcuts.html">keyboard shortcuts</a>: <kbd>Ctrl</kbd>+<kbd>Z</kbd>, <kbd>Ctrl</kbd>+<kbd>Enter</kbd> and the arrow keys cover most needs.</li>
+</ul>
+<aside class="adslot" aria-label="Advertisement"><div class="adlbl"><span class="adtag">ADVERTISEMENT</span><span class="adnote">Ads help keep Violet free and open source.</span></div><div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside>
 
 <nav class="pager" aria-label="Previous / Next"><a class="pn prev" href="/docs/install.html"><span>← Previous</span><strong>Install on your desktop</strong></a><a class="pn next" href="/docs/elements.html"><span>Next →</span><strong>Adding elements</strong></a></nav>
 <p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/docs/interface.html">Edit this page on GitHub</a></p>
 </article>
-<nav class="toc" aria-label="On this page"><p class="sgtitle">On this page</p><ul><li><a href="#topbar">The top bar</a></li><li><a href="#panel">The tool panel</a></li><li><a href="#canvas">The canvas</a></li><li><a href="#document">Several diagrams at once</a></li></ul></nav>
+<nav class="toc" aria-label="On this page"><p class="sgtitle">On this page</p><ul><li><a href="#topbar">The top bar</a></li><li><a href="#panel">The tool panel</a></li><li><a href="#canvas">The canvas</a></li><li><a href="#document">Several diagrams at once</a></li><li><a href="#themes">Light and dark themes</a></li><li><a href="#small-screens">Small screens and touch</a></li><li><a href="#languages">Interface language</a></li><li><a href="#tips">Tips to work faster</a></li></ul></nav>
 </main>
 </div>
 </div>
@@ -133,15 +135,15 @@ Download</a>
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">A free, open-source and lightweight diagram editor, for students, teachers and developers.</p>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">A free, open-source and lightweight diagram editor, for students, teachers and all professionals.</p>
 </div>
 <nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUCT</strong><a href="/#diagrams" style="color: #BEB8D3">Diagrams</a><a href="/#features" style="color: #BEB8D3">Features</a><a href="/#download" style="color: #BEB8D3">Download</a><a href="https://violetumleditor.github.io/product" style="color: #BEB8D3">Launch online</a></nav>
-<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/docs/" style="color: #BEB8D3">User guide</a><a href="/docs/" style="color: #BEB8D3">Getting started</a><a href="/docs/" style="color: #BEB8D3">Files &amp; storage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Developer guide</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/docs/" style="color: #BEB8D3">User guide</a><a href="/docs/online.html" style="color: #BEB8D3">Getting started</a><a href="/docs/files.html" style="color: #BEB8D3">Files &amp; storage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Developer guide</a></nav>
 <nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNITY</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — source code</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — website</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Historical website</a></nav>
 </div>
 <div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
 <span>© Violet contributors · Released under the GNU GPL</span>
-<span>Hosted on GitHub Pages</span>
+<nav aria-label="About this site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/about.html" style="color: #8F86B0">About</a><a href="/about.html#contact" style="color: #8F86B0">Contact</a><a href="/privacy.html" style="color: #8F86B0">Privacy &amp; cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Manage cookies</a></nav><span>Hosted on GitHub Pages</span>
 </div>
 </div>
 </footer>

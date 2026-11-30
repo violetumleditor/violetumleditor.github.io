@@ -73,23 +73,11 @@ Télécharger</a>
 </div>
 </header>
 
-<!-- ============ AD BAND (option A, recommended) ============ -->
-<aside class="adband" aria-label="Publicité" style="background: #F6F3FC; border-bottom: 1px solid #ECE8F4">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px">
-<div style="width: 100%; max-width: 728px; display: flex; justify-content: space-between; gap: 12px; font-size: 11px; color: #6B6680">
-<span style="font-weight: 600; letter-spacing: .12em">PUBLICITÉ</span>
-<span class="adnote">La publicité aide Violet à rester libre et gratuit.</span>
-</div>
-<div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
-</div>
-</aside>
-
-
 <div class="docs-wrap">
 <button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu de la documentation — Relier des éléments</span>
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
 <div class="docs">
-<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html" aria-current="page">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html" aria-current="page">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li><li><a href="/fr/docs/bpmn-diagram.html">Diagramme de processus BPMN</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
 <main id="main" class="dmain">
 <article class="article">
 <p class="crumb"><a href="/fr/docs/">Documentation</a> <span aria-hidden="true">/</span> Utiliser Violet</p>
@@ -103,11 +91,21 @@ Télécharger</a>
 <h2 id="text">Du texte sur un lien</h2>
 <p>Sélectionnez un lien et tapez : le texte se place au milieu du lien. Les propriétés du lien proposent aussi une étiquette de début, une étiquette de fin et des styles de trait.</p>
 <figure class="shot"><img src="/assets/img/docs/message-dialog.png" alt="Propriétés d’un message de diagramme de séquence" width="280" height="140" loading="lazy"></figure>
+<h2 id="generic">Les liens génériques</h2>
+<p>Les outils communs proposent aussi cinq liens génériques, disponibles dans tous les diagrammes&nbsp;: <em>Trait</em>, <em>Flèche</em>, <em>Double</em> (une flèche à chaque bout), <em>Pointillés</em> et <em>Coudé</em>. Servez-vous-en pour rattacher une note à un élément, ou pour tracer une relation sans signification UML.</p>
+<h2 id="reshape">Modifier le tracé d’un lien</h2>
+<p>Violet trace les liens à angle droit et évite de traverser les éléments qu’ils relient. Pour un autre chemin, sélectionnez le lien et faites glisser l’un de ses points pour ajouter un coude&nbsp;; faites glisser un coude pour le déplacer. Chaque extrémité d’un lien sélectionné peut aussi être glissée sur un autre élément pour le rebrancher, sans l’effacer ni le redessiner.</p>
+<h2 id="styles">Styles de trait</h2>
+<p>Les propriétés d’un lien règlent sa forme et ses angles. La forme est <em>Automatique</em> par défaut (Violet choisit le tracé), <em>Droit</em> pour une ligne directe, <em>Libre</em> pour placer les coudes vous-même, ou un tracé imposé comme <em>Horizontal puis vertical</em>. Les angles peuvent être vifs ou plus ou moins arrondis. La plupart des diagrammes se lisent mieux avec des liens automatiques à angle droit&nbsp;; les lignes droites conviennent aux diagrammes dont les éléments sont disposés en cercle, comme certains diagrammes d’états ou de cas d’utilisation.</p>
+<h2 id="rules">Seulement des liens valides</h2>
+<p>Chaque type de diagramme sait quelles relations ont un sens entre deux éléments. Dans un diagramme de classes, une interface peut être implémentée par une classe, mais une classe ne peut pas l’être. Dans un diagramme BPMN, un enchaînement relie les étapes d’un même participant, tandis qu’un message va d’un participant à un autre. Violet ne propose que les liens valides à l’endroit où vous relâchez, ce qui évite la plupart des erreurs de modélisation avant même qu’elles arrivent.</p>
+<div class="callout callout-tip">Astuce&nbsp;: pour supprimer un lien, sélectionnez-le et appuyez sur <kbd>Suppr</kbd>. Supprimer un élément supprime aussi les liens qui y sont attachés, et <kbd>Ctrl</kbd>+<kbd>Z</kbd> remet tout en place.</div>
+<aside class="adslot" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span><span class="adnote">Les annonces aident à garder Violet libre et gratuit.</span></div><div class="adw"><ins class="adsbygoogle vads" style="display:inline-block" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside>
 
 <nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/elements.html"><span>← Précédent</span><strong>Ajouter des éléments</strong></a><a class="pn next" href="/fr/docs/properties.html"><span>Suivant →</span><strong>Modifier les propriétés</strong></a></nav>
 <p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/docs/links.html">Modifier cette page sur GitHub</a></p>
 </article>
-<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#tool">Avec un outil de relation</a></li><li><a href="#handle">Avec la poignée de liaison</a></li><li><a href="#text">Du texte sur un lien</a></li></ul></nav>
+<nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#tool">Avec un outil de relation</a></li><li><a href="#handle">Avec la poignée de liaison</a></li><li><a href="#text">Du texte sur un lien</a></li><li><a href="#generic">Les liens génériques</a></li><li><a href="#reshape">Modifier le tracé d’un lien</a></li><li><a href="#styles">Styles de trait</a></li><li><a href="#rules">Seulement des liens valides</a></li></ul></nav>
 </main>
 </div>
 </div>
@@ -117,15 +115,15 @@ Télécharger</a>
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
-<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et les développeurs.</p>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
 </div>
 <nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product" style="color: #BEB8D3">Lancer en ligne</a></nav>
-<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
 <nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
 </div>
 <div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
 <span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
-<span>Hébergé sur GitHub Pages</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
 </div>
 </div>
 </footer>
