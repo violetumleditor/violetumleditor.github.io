@@ -20,7 +20,7 @@ Plain static HTML, no build step: GitHub Pages serves the files as they are (`.n
 
 ## Advertising
 
-The Google AdSense unit sits after the content: at the end of each documentation article, and in the hero of the home page, under the "No sign-up" line. The about and privacy pages have none. Its publisher id and slot are in each `<ins class="adsbygoogle">` element, and the slot hides itself when no ad is served.
+The Google AdSense unit sits after the content: as a 200 × 200 square at the top of the left menu of each documentation page (hidden with the menu on small screens), and in the hero of the home page, under the "No sign-up" line. The about and privacy pages have none. Its publisher id and slot are in each `<ins class="adsbygoogle">` element, and the slot hides itself when no ad is served.
 
 The consent message for visitors from the EEA, the UK and Switzerland is Google's own (AdSense, *Privacy & messaging*). The *Manage cookies* link of the footer reopens it.
 
