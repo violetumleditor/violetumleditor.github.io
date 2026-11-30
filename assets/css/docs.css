@@ -38,11 +38,12 @@
 .pn.next{text-align:right}
 .pn:hover{border-color:#C9BDF0;color:#1A1530}
 .editgh{margin-top:20px;font-size:13.5px}
-.toc{flex:0 0 200px;position:sticky;top:24px;font-size:14px;padding-top:48px}
+.tocside{flex:0 0 200px;position:sticky;top:24px;align-self:flex-start;padding-top:48px;display:flex;flex-direction:column;gap:28px}
+.toc{font-size:14px}
 .toc a{display:block;padding:4px 12px;color:#3D3852;box-shadow:inset 1px 0 0 #E6E1F0}
 .toc a:hover{color:#6C4EBE;box-shadow:inset 2px 0 0 #6C4EBE}
 .docbtn{display:none;width:100%;margin-top:16px;height:48px;padding:0 16px;align-items:center;justify-content:space-between;gap:12px;border:1px solid #E6E1F0;border-radius:10px;background:#FBFAFD;font:600 15px Inter,sans-serif;color:#1A1530;cursor:pointer;text-align:left}
-@media (max-width:1180px){.toc{display:none}}
+@media (max-width:1180px){.tocside{display:none}}
 @media (max-width:860px){
   .docbtn{display:flex}
   .docs{display:block}

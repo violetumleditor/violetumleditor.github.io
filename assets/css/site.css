@@ -215,7 +215,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #A78BFA;outline-offset:2p
 .adtag{font-weight:600;letter-spacing:.12em}
 .adslot:has(ins.adsbygoogle[data-ad-status="unfilled"]),.adslot.ad-hidden{display:none}
 .adhero{margin:4px 0 0;width:100%;border:0;padding:0}
-.adside{margin:0;padding:0 0 4px;border:0;align-items:flex-start}
-.adside .adlbl{padding:0 10px}
-.adside .adw{min-height:200px;justify-content:flex-start;padding:0 10px}
+.adtoc{margin:0;padding:0;border:0;align-items:flex-start}
+.adtoc .adlbl{padding:0}
+.adtoc .adw{min-height:200px;justify-content:flex-start;padding:0}
 #download code{overflow-wrap:anywhere;min-width:0}
