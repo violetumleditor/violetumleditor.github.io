@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UML guides — Violet</title>
+<meta name="description" content="Free, practical guides to UML and BPMN: what UML is, the relationships between classes, step-by-step class and sequence diagram tutorials, and BPMN versus activity diagrams.">
+<link rel="canonical" href="https://violetumleditor.github.io/guides/">
+<link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/guides/">
+<link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/guides/">
+<link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/guides/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UML guides — Violet">
+<meta property="og:description" content="Free, practical guides to UML and BPMN: what UML is, the relationships between classes, step-by-step class and sequence diagram tutorials, and BPMN versus activity diagrams.">
+<meta property="og:url" content="https://violetumleditor.github.io/guides/">
+<meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6C4EBE">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/docs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://violetumleditor.github.io/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://violetumleditor.github.io/docs/"},{"@type":"ListItem","position":3,"name":"Install on your desktop","item":"https://violetumleditor.github.io/docs/install.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://violetumleditor.github.io/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://violetumleditor.github.io/guides/"}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 5; border-bottom: 1px solid #ECE8F4; background: #FBFAFD">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; gap: 32px">
+<a href="/" class="brandlink" style="display: flex; align-items: center; gap: 10px; color: #1A1530; flex-shrink: 0">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+<span class="brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; white-space: nowrap">Violet <span style="font-weight: 500">UML Editor</span></span>
+</a>
+<div class="nl" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; flex-grow: 1">
+<a class="navlink" href="/#diagrams">Diagrams</a>
+<a class="navlink" href="/#features">Features</a>
+<a class="navlink" href="/docs/">Documentation</a>
+<a class="navlink" href="/guides/" aria-current="page" style="color:#6C4EBE;font-weight:600">Guides</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+GitHub</a>
+</div>
+<span class="sp" style="flex-grow: 1; display: none"></span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div role="group" aria-label="Language" style="display: flex; padding: 3px; border-radius: 10px; background: #EFEBF8">
+<a href="#" hreflang="en" lang="en" aria-current="true" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: #FFFFFF; color: #1A1530; box-shadow: 0 1px 2px rgba(40,20,90,.18)">EN</a><a href="/fr/guides/" hreflang="fr" lang="fr" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: transparent; color: #5B5671; box-shadow: none">FR</a>
+</div>
+<a class="cta2" href="https://violetumleditor.github.io/product/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px; background: #FFFFFF; white-space: nowrap">Launch online</a>
+<a class="cta1" href="https://sourceforge.net/projects/violet/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px; white-space: nowrap">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+Download</a>
+<button type="button" class="burger" id="burger" aria-controls="mmenu" aria-expanded="false" aria-label="Open menu" style="display: none; width: 44px; height: 44px; border: 1px solid #D9D3EA; border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; color: #1A1530">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</nav>
+<div id="mmenu" hidden class="mmenu" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-bottom: 1px solid #ECE8F4; box-shadow: 0 24px 40px -24px rgba(40,20,90,.3); padding: 12px 24px 24px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
+<a class="navlink" href="/#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrams</a>
+<a class="navlink" href="/#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Features</a>
+<a class="navlink" href="/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
+<a class="navlink" href="/guides/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Guides</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — source code</a>
+<a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — website</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+<a href="https://violetumleditor.github.io/product/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px">Launch online</a>
+<a href="https://sourceforge.net/projects/violet/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px">Download</a>
+</div>
+</div>
+</header>
+
+<div class="docs-wrap">
+<button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Guides menu — UML guides</span>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+<div class="docs">
+<nav class="dside" id="dside" aria-label="Guides menu"><div class="sgroup"><p class="sgtitle">UML guides</p><ul><li><a href="/guides/" aria-current="page">Overview</a></li><li><a href="/guides/what-is-uml.html">What is UML?</a></li><li><a href="/guides/uml-relationships.html">UML relationships explained</a></li><li><a href="/guides/class-diagram-tutorial.html">Class diagram tutorial</a></li><li><a href="/guides/sequence-diagram-tutorial.html">Sequence diagram tutorial</a></li><li><a href="/guides/bpmn-vs-activity-diagram.html">BPMN or activity diagram?</a></li></ul></div><div class="sgroup"><p class="sgtitle">Documentation</p><ul><li><a href="/docs/">User guide</a></li><li><a href="/docs/class-diagram.html">Class diagram</a></li><li><a href="/docs/sequence-diagram.html">Sequence diagram</a></li><li><a href="/docs/faq.html">FAQ</a></li></ul></div></nav>
+<main id="main" class="dmain">
+<article class="article">
+<p class="crumb"><a href="/">Home</a> <span aria-hidden="true">/</span> Guides</p>
+<h1>Learn UML with practical guides</h1>
+<p class="lead">Practical, example-driven guides to modeling with UML and BPMN, whatever tool you draw with.</p>
+
+<p>The <a href="/docs/">user guide</a> explains how Violet works, button by button. These guides answer a different question: <strong>what should I draw, and why?</strong> Each one takes a concept that students and developers regularly ask about, explains it with plain words and a concrete example, and points out the mistakes that are easy to make. You can follow them with Violet, which runs <a href="/docs/online.html">in your browser</a> with no sign-up, or with any other UML tool.</p>
+<h2 id="start">Where to start</h2>
+<p>If UML is new to you, read <a href="/guides/what-is-uml.html">What is UML?</a> first: it presents the diagram types and tells you which few are worth learning first. Then move on to the class diagram, the one you will meet most often, with <a href="/guides/uml-relationships.html">the relationships between classes</a> and the <a href="/guides/class-diagram-tutorial.html">step-by-step tutorial</a>. The <a href="/guides/sequence-diagram-tutorial.html">sequence diagram tutorial</a> shows how the same classes collaborate over time, and the last guide helps you <a href="/guides/bpmn-vs-activity-diagram.html">choose between BPMN and an activity diagram</a> to describe a process.</p>
+<h2 id="list">All the guides</h2>
+<div class="gcards"><a class="gcard" href="/guides/what-is-uml.html"><strong>What is UML? A practical introduction</strong><span>What UML is, why it exists, the 14 diagram types sorted into structure and behavior, and the five diagrams worth learning first, with tips for students and developers.</span><em>7 min read · Read the guide →</em></a><a class="gcard" href="/guides/uml-relationships.html"><strong>UML relationships explained: association, aggregation, composition, inheritance</strong><span>Association, dependency, inheritance, realization, aggregation and composition in UML class diagrams: what each arrow means, how to read multiplicities, and how to choose.</span><em>8 min read · Read the guide →</em></a><a class="gcard" href="/guides/class-diagram-tutorial.html"><strong>Class diagram tutorial: model a library step by step</strong><span>A step-by-step UML class diagram tutorial: from a short description of a library to classes, attributes, operations, associations, composition and multiplicities, with the finished diagram.</span><em>9 min read · Read the guide →</em></a><a class="gcard" href="/guides/sequence-diagram-tutorial.html"><strong>Sequence diagram tutorial: an online card payment</strong><span>Learn UML sequence diagrams with a worked example: lifelines, synchronous messages, returns, activation bars, self-calls and alt fragments, applied to an online card payment.</span><em>8 min read · Read the guide →</em></a><a class="gcard" href="/guides/bpmn-vs-activity-diagram.html"><strong>BPMN or UML activity diagram: which one to choose?</strong><span>BPMN process diagrams and UML activity diagrams both describe workflows. Compare their audience, notation, events, swimlanes and messages, and learn when to use each, with examples.</span><em>7 min read · Read the guide →</em></a></div>
+<h2 id="method">How these guides are written</h2>
+<p>Every example is small enough to be drawn in a few minutes, and every figure on these pages was drawn with the notation Violet uses, so what you read is what you will get on screen. The guides stick to the parts of UML that are taught and used in practice, and say so when a detail is left out. If you spot an error or would like a topic covered, the pages are open source: use the <em>Edit this page on GitHub</em> link at the bottom of each one, or <a href="/about.html#contact">contact us</a>.</p>
+
+<nav class="pager" aria-label="Previous / Next"><span></span><a class="pn next" href="/guides/what-is-uml.html"><span>Next →</span><strong>What is UML?</strong></a></nav>
+<p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/guides/index.html">Edit this page on GitHub</a></p>
+</article>
+<div class="tocside"><nav class="toc" aria-label="On this page"><p class="sgtitle">On this page</p><ul><li><a href="#start">Where to start</a></li><li><a href="#list">All the guides</a></li><li><a href="#method">How these guides are written</a></li></ul></nav><aside class="adslot adtoc" aria-label="Advertisement"><div class="adlbl"><span class="adtag">ADVERTISEMENT</span></div><div class="adw"><ins class="adsbygoogle" style="display:inline-block;width:200px;height:200px" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside></div>
+</main>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer style="background: #0F0C1F; color: #BEB8D3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">A free, open-source and lightweight diagram editor, for students, teachers and all professionals.</p>
+</div>
+<nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUCT</strong><a href="/#diagrams" style="color: #BEB8D3">Diagrams</a><a href="/#features" style="color: #BEB8D3">Features</a><a href="/#download" style="color: #BEB8D3">Download</a><a href="https://violetumleditor.github.io/product/" style="color: #BEB8D3">Launch online</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/docs/" style="color: #BEB8D3">User guide</a><a href="/guides/" style="color: #BEB8D3">UML guides</a><a href="/docs/online.html" style="color: #BEB8D3">Getting started</a><a href="/docs/files.html" style="color: #BEB8D3">Files &amp; storage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Developer guide</a></nav>
+<nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNITY</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — source code</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — website</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Historical website</a></nav>
+</div>
+<div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
+<span>© Violet contributors · Released under the GNU GPL</span>
+<nav aria-label="About this site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/about.html" style="color: #8F86B0">About</a><a href="/about.html#contact" style="color: #8F86B0">Contact</a><a href="/privacy.html" style="color: #8F86B0">Privacy &amp; cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Manage cookies</a></nav><span>Hosted on GitHub Pages</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

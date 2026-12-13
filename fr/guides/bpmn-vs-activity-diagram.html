@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPMN ou diagramme d’activité UML : lequel choisir ? — Violet</title>
+<meta name="description" content="Le diagramme de processus BPMN et le diagramme d’activité UML décrivent tous deux des flux de travail. Comparez public, notation, évènements, couloirs et messages, et sachez quand utiliser chacun.">
+<link rel="canonical" href="https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html">
+<link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/guides/bpmn-vs-activity-diagram.html">
+<link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html">
+<link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/guides/bpmn-vs-activity-diagram.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BPMN ou diagramme d’activité UML : lequel choisir ? — Violet">
+<meta property="og:description" content="Le diagramme de processus BPMN et le diagramme d’activité UML décrivent tous deux des flux de travail. Comparez public, notation, évènements, couloirs et messages, et sachez quand utiliser chacun.">
+<meta property="og:url" content="https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html">
+<meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6C4EBE">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/docs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://violetumleditor.github.io/fr/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://violetumleditor.github.io/fr/docs/"},{"@type":"ListItem","position":3,"name":"Installer sur votre ordinateur","item":"https://violetumleditor.github.io/fr/docs/install.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://violetumleditor.github.io/fr/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://violetumleditor.github.io/fr/guides/"},{"@type":"ListItem","position":3,"name":"BPMN ou diagramme d’activité ?","item":"https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"BPMN ou diagramme d’activité UML : lequel choisir ?","description":"Le diagramme de processus BPMN et le diagramme d’activité UML décrivent tous deux des flux de travail. Comparez public, notation, évènements, couloirs et messages, et sachez quand utiliser chacun.","inLanguage":"fr","url":"https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html","mainEntityOfPage":"https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html","datePublished":"2026-12-13","dateModified":"2026-12-13","image":"https://violetumleditor.github.io/assets/img/og-image.png","author":{"@type":"Organization","name":"Violet contributors","url":"https://violetumleditor.github.io/fr/a-propos.html"},"publisher":{"@type":"Organization","name":"Violet","logo":{"@type":"ImageObject","url":"https://violetumleditor.github.io/assets/img/logo.png"}}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="page">
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 5; border-bottom: 1px solid #ECE8F4; background: #FBFAFD">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; gap: 32px">
+<a href="/fr/" class="brandlink" style="display: flex; align-items: center; gap: 10px; color: #1A1530; flex-shrink: 0">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+<span class="brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; white-space: nowrap">Violet <span style="font-weight: 500">UML Editor</span></span>
+</a>
+<div class="nl" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; flex-grow: 1">
+<a class="navlink" href="/fr/#diagrams">Diagrammes</a>
+<a class="navlink" href="/fr/#features">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/">Documentation</a>
+<a class="navlink" href="/fr/guides/" aria-current="page" style="color:#6C4EBE;font-weight:600">Guides</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+GitHub</a>
+</div>
+<span class="sp" style="flex-grow: 1; display: none"></span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div role="group" aria-label="Langue" style="display: flex; padding: 3px; border-radius: 10px; background: #EFEBF8">
+<a href="/guides/bpmn-vs-activity-diagram.html" hreflang="en" lang="en" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: transparent; color: #5B5671; box-shadow: none">EN</a><a href="#" hreflang="fr" lang="fr" aria-current="true" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: #FFFFFF; color: #1A1530; box-shadow: 0 1px 2px rgba(40,20,90,.18)">FR</a>
+</div>
+<a class="cta2" href="https://violetumleditor.github.io/product/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px; background: #FFFFFF; white-space: nowrap">Lancer en ligne</a>
+<a class="cta1" href="https://sourceforge.net/projects/violet/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px; white-space: nowrap">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+Télécharger</a>
+<button type="button" class="burger" id="burger" aria-controls="mmenu" aria-expanded="false" aria-label="Ouvrir le menu" style="display: none; width: 44px; height: 44px; border: 1px solid #D9D3EA; border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; color: #1A1530">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</nav>
+<div id="mmenu" hidden class="mmenu" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-bottom: 1px solid #ECE8F4; box-shadow: 0 24px 40px -24px rgba(40,20,90,.3); padding: 12px 24px 24px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
+<a class="navlink" href="/fr/#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrammes</a>
+<a class="navlink" href="/fr/#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
+<a class="navlink" href="/fr/guides/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Guides</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — code source</a>
+<a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — site web</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+<a href="https://violetumleditor.github.io/product/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px">Lancer en ligne</a>
+<a href="https://sourceforge.net/projects/violet/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px">Télécharger</a>
+</div>
+</div>
+</header>
+
+<div class="docs-wrap">
+<button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu des guides — BPMN ou diagramme d’activité ?</span>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+<div class="docs">
+<nav class="dside" id="dside" aria-label="Menu des guides"><div class="sgroup"><p class="sgtitle">Guides UML</p><ul><li><a href="/fr/guides/">Présentation</a></li><li><a href="/fr/guides/what-is-uml.html">Qu’est-ce qu’UML ?</a></li><li><a href="/fr/guides/uml-relationships.html">Les relations UML expliquées</a></li><li><a href="/fr/guides/class-diagram-tutorial.html">Tutoriel du diagramme de classes</a></li><li><a href="/fr/guides/sequence-diagram-tutorial.html">Tutoriel du diagramme de séquence</a></li><li><a href="/fr/guides/bpmn-vs-activity-diagram.html" aria-current="page">BPMN ou diagramme d’activité ?</a></li></ul></div><div class="sgroup"><p class="sgtitle">Documentation</p><ul><li><a href="/fr/docs/">Guide utilisateur</a></li><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<main id="main" class="dmain">
+<article class="article">
+<p class="crumb"><a href="/fr/guides/">Guides</a> <span aria-hidden="true">/</span> 7 min de lecture</p>
+<h1>BPMN ou diagramme d’activité UML : lequel choisir ?</h1>
+<p class="lead">Tous deux tracent des boîtes et des flèches pour décrire un processus, et tous deux ont des couloirs. Ils ne sont pourtant pas interchangeables : voici ce qui les distingue, et comment choisir.</p>
+
+<h2 id="common">Ce qu’ils ont en commun</h2>
+<p>Un diagramme d’activité et un diagramme de processus BPMN décrivent tous deux un <strong>flux de travail</strong>&nbsp;: un point de départ, des actions dans un ordre donné, des décisions qui orientent le flux, des branches qui s’exécutent en parallèle, et une fin. Tous deux peuvent répartir le travail entre participants à l’aide de couloirs. Pour un processus simple, les deux diagrammes se ressemblent beaucoup, et l’un ou l’autre ferait l’affaire.</p>
+<p>Les différences apparaissent dès que le processus fait intervenir plusieurs organisations, de l’attente, des délais ou des messages. Elles tiennent aux origines différentes des deux notations.</p>
+<h2 id="origins">Deux notations, deux publics</h2>
+<p>Le <strong>diagramme d’activité</strong> fait partie d’UML, un langage conçu pour le logiciel. Il est à son aise pour décrire un algorithme, les étapes d’un cas d’utilisation ou le fonctionnement interne d’une application. Ses lecteurs sont surtout des analystes et des développeurs.</p>
+<p><strong>BPMN</strong>, pour <em>Business Process Model and Notation</em>, est lui aussi maintenu par l’OMG, mais a été conçu pour les analystes métier. Son but est de décrire le fonctionnement d’une organisation de façon lisible par les responsables, les pilotes de processus et l’informatique, et même exécutable par des moteurs de processus. Ses lecteurs comptent des personnes qui n’écriront jamais de code.</p>
+<h2 id="compare">Côte à côte</h2>
+<table><thead><tr><th></th><th>Diagramme d’activité UML</th><th>Diagramme de processus BPMN</th></tr></thead><tbody>
+<tr><td>Usage principal</td><td>logique d’un cas d’utilisation, d’une opération ou d’un algorithme</td><td>processus métier entre personnes et organisations</td></tr>
+<tr><td>Étapes</td><td>actions (rectangles arrondis)</td><td>tâches, et sous-processus dépliables</td></tr>
+<tr><td>Décisions et parallélisme</td><td>losanges de décision, barres de débranchement et de jonction</td><td>passerelles&nbsp;: exclusive, parallèle, inclusive, basée sur les évènements</td></tr>
+<tr><td>Participants</td><td>partitions (couloirs)</td><td>bassins (<em>pools</em>) pour les organisations, couloirs pour les rôles internes</td></tr>
+<tr><td>Communication</td><td>signaux émis et reçus</td><td>flux de messages entre bassins, élément à part entière</td></tr>
+<tr><td>Évènements et temps</td><td>nœuds initial et final, actions d’attente d’évènement et de temps</td><td>un riche ensemble d’évènements de début, intermédiaires et de fin&nbsp;: message, minuterie, erreur, escalade…</td></tr>
+<tr><td>Données</td><td>nœuds objets et flux d’objets</td><td>objets de données et magasins de données</td></tr>
+<tr><td>S’associe avec</td><td>diagrammes de classes, de séquence et d’états du même système</td><td>documentation des processus, moteurs de processus</td></tr>
+</tbody></table>
+<h2 id="pools">La différence décisive&nbsp;: bassins et messages</h2>
+<p>En BPMN, chaque participant indépendant, un client, une boutique, un transporteur, reçoit son propre <strong>bassin</strong>. À l’intérieur d’un bassin, le flux de séquence (flèches pleines) donne l’ordre des tâches. <strong>Entre</strong> bassins, les flux de séquence sont interdits&nbsp;: les participants ne communiquent que par des <strong>flux de messages</strong>, flèches pointillées qui partent d’un petit cercle. Cette règle oblige à rendre visible chaque passage de relais entre organisations&nbsp;: qui envoie quoi à qui, et où chacun attend une réponse.</p>
+<p>Un diagramme d’activité peut tracer des couloirs pour le client et la boutique, mais rien n’y distingue une étape confiée à un collègue de la même équipe d’un courrier envoyé à une autre entreprise. Pour un circuit interne, cela suffit&nbsp;; pour un processus qui franchit les frontières de l’entreprise, BPMN en dit plus avec moins.</p>
+<h2 id="events">Évènements et attente</h2>
+<p>BPMN excelle aussi à décrire <strong>ce qu’attend un processus</strong>. Un cercle avec une enveloppe signifie «&nbsp;un message arrive&nbsp;», un cercle avec une horloge «&nbsp;trois jours se sont écoulés&nbsp;», un cercle épais marque une fin. Posé sur le bord d’une tâche, un évènement l’interrompt&nbsp;: «&nbsp;si le colis n’est pas livré au bout de dix jours, ouvrir une réclamation&nbsp;». Exprimer la même chose dans un diagramme d’activité est possible, avec des régions interruptibles et des évènements temporels, mais c’est moins familier aux lecteurs.</p>
+<h2 id="when-activity">Quand choisir un diagramme d’activité</h2>
+<ul>
+<li>Vous décrivez les étapes d’un cas d’utilisation, ou la logique d’une opération, au sein d’une conception logicielle.</li>
+<li>Vos lecteurs sont des développeurs et le diagramme côtoie des diagrammes de classes et de séquence.</li>
+<li>Le flux manipule des objets dont l’état compte, que vous voulez montrer comme nœuds objets.</li>
+<li>Vous étudiez UML&nbsp;: le diagramme d’activité figure dans presque tous les cours de génie logiciel.</li>
+</ul>
+<h2 id="when-bpmn">Quand choisir BPMN</h2>
+<ul>
+<li>Le processus fait intervenir plusieurs services ou organisations qui échangent documents ou messages.</li>
+<li>Vos lecteurs sont des gens du métier&nbsp;: pilotes de processus, responsables qualité, consultants.</li>
+<li>Les délais, l’attente et les exceptions sont une part importante de l’histoire.</li>
+<li>Le modèle pourrait ensuite être automatisé par un moteur de workflow ou de processus.</li>
+</ul>
+<h2 id="example">Le même processus, de deux façons</h2>
+<p>Prenons une commande en ligne&nbsp;: le client commande, la boutique vérifie le stock, puis refuse la commande ou expédie le colis. En <a href="/fr/docs/activity-diagram.html">diagramme d’activité</a>, vous tracez deux couloirs, <em>Client</em> et <em>Boutique</em>, un nœud initial, les actions <em>Passer commande</em> et <em>Vérifier le stock</em>, un losange de décision avec les gardes <code>[en stock]</code> et <code>[rupture]</code>, puis les actions qui suivent. En <a href="/fr/docs/bpmn-diagram.html">diagramme BPMN</a>, le client et la boutique deviennent deux bassins&nbsp;; la commande, le refus et le colis deviennent des flux de messages entre eux&nbsp;; la décision devient une passerelle exclusive. La version BPMN rend évident que le client attend l’un de deux messages, ce que la version activité laisse implicite.</p>
+<h2 id="both">Peut-on utiliser les deux&nbsp;?</h2>
+<p>Oui, et beaucoup de projets le font&nbsp;: un diagramme BPMN pour s’accorder avec le métier sur le fonctionnement du processus, puis des cas d’utilisation, des diagrammes d’activité et de séquence UML pour concevoir le logiciel qui en outille certaines tâches. Violet dessine les deux, vous pouvez donc les garder côte à côte dans le même outil. Quel que soit votre choix, les mêmes conseils valent&nbsp;: un processus par diagramme, un début et une fin clairs, des verbes pour les actions, et des étiquettes courtes sur chaque décision.</p>
+
+<nav class="pager" aria-label="Previous / Next"><a class="pn prev" href="/fr/guides/sequence-diagram-tutorial.html"><span>← Précédent</span><strong>Tutoriel du diagramme de séquence</strong></a></nav>
+<p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/guides/bpmn-vs-activity-diagram.html">Modifier cette page sur GitHub</a></p>
+</article>
+<div class="tocside"><nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#common">Ce qu’ils ont en commun</a></li><li><a href="#origins">Deux notations, deux publics</a></li><li><a href="#compare">Côte à côte</a></li><li><a href="#pools">La différence décisive&nbsp;: bassins et messages</a></li><li><a href="#events">Évènements et attente</a></li><li><a href="#when-activity">Quand choisir un diagramme d’activité</a></li><li><a href="#when-bpmn">Quand choisir BPMN</a></li><li><a href="#example">Le même processus, de deux façons</a></li><li><a href="#both">Peut-on utiliser les deux&nbsp;?</a></li></ul></nav><aside class="adslot adtoc" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span></div><div class="adw"><ins class="adsbygoogle" style="display:inline-block;width:200px;height:200px" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside></div>
+</main>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer style="background: #0F0C1F; color: #BEB8D3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
+</div>
+<nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product/" style="color: #BEB8D3">Lancer en ligne</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/guides/" style="color: #BEB8D3">Guides UML</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
+</div>
+<div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
+<span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

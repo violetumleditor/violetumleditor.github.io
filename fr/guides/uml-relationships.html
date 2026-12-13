@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les relations UML expliquées : association, agrégation, composition, héritage — Violet</title>
+<meta name="description" content="Association, dépendance, héritage, réalisation, agrégation et composition dans les diagrammes de classes UML : le sens de chaque flèche, la lecture des multiplicités et comment choisir.">
+<link rel="canonical" href="https://violetumleditor.github.io/fr/guides/uml-relationships.html">
+<link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/guides/uml-relationships.html">
+<link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/guides/uml-relationships.html">
+<link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/guides/uml-relationships.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Les relations UML expliquées : association, agrégation, composition, héritage — Violet">
+<meta property="og:description" content="Association, dépendance, héritage, réalisation, agrégation et composition dans les diagrammes de classes UML : le sens de chaque flèche, la lecture des multiplicités et comment choisir.">
+<meta property="og:url" content="https://violetumleditor.github.io/fr/guides/uml-relationships.html">
+<meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6C4EBE">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/docs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://violetumleditor.github.io/fr/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://violetumleditor.github.io/fr/docs/"},{"@type":"ListItem","position":3,"name":"Installer sur votre ordinateur","item":"https://violetumleditor.github.io/fr/docs/install.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://violetumleditor.github.io/fr/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://violetumleditor.github.io/fr/guides/"},{"@type":"ListItem","position":3,"name":"Les relations UML expliquées","item":"https://violetumleditor.github.io/fr/guides/uml-relationships.html"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Les relations UML expliquées : association, agrégation, composition, héritage","description":"Association, dépendance, héritage, réalisation, agrégation et composition dans les diagrammes de classes UML : le sens de chaque flèche, la lecture des multiplicités et comment choisir.","inLanguage":"fr","url":"https://violetumleditor.github.io/fr/guides/uml-relationships.html","mainEntityOfPage":"https://violetumleditor.github.io/fr/guides/uml-relationships.html","datePublished":"2026-12-13","dateModified":"2026-12-13","image":"https://violetumleditor.github.io/assets/img/og-image.png","author":{"@type":"Organization","name":"Violet contributors","url":"https://violetumleditor.github.io/fr/a-propos.html"},"publisher":{"@type":"Organization","name":"Violet","logo":{"@type":"ImageObject","url":"https://violetumleditor.github.io/assets/img/logo.png"}}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="page">
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 5; border-bottom: 1px solid #ECE8F4; background: #FBFAFD">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; gap: 32px">
+<a href="/fr/" class="brandlink" style="display: flex; align-items: center; gap: 10px; color: #1A1530; flex-shrink: 0">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+<span class="brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; white-space: nowrap">Violet <span style="font-weight: 500">UML Editor</span></span>
+</a>
+<div class="nl" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; flex-grow: 1">
+<a class="navlink" href="/fr/#diagrams">Diagrammes</a>
+<a class="navlink" href="/fr/#features">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/">Documentation</a>
+<a class="navlink" href="/fr/guides/" aria-current="page" style="color:#6C4EBE;font-weight:600">Guides</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+GitHub</a>
+</div>
+<span class="sp" style="flex-grow: 1; display: none"></span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div role="group" aria-label="Langue" style="display: flex; padding: 3px; border-radius: 10px; background: #EFEBF8">
+<a href="/guides/uml-relationships.html" hreflang="en" lang="en" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: transparent; color: #5B5671; box-shadow: none">EN</a><a href="#" hreflang="fr" lang="fr" aria-current="true" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: #FFFFFF; color: #1A1530; box-shadow: 0 1px 2px rgba(40,20,90,.18)">FR</a>
+</div>
+<a class="cta2" href="https://violetumleditor.github.io/product/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px; background: #FFFFFF; white-space: nowrap">Lancer en ligne</a>
+<a class="cta1" href="https://sourceforge.net/projects/violet/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px; white-space: nowrap">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+Télécharger</a>
+<button type="button" class="burger" id="burger" aria-controls="mmenu" aria-expanded="false" aria-label="Ouvrir le menu" style="display: none; width: 44px; height: 44px; border: 1px solid #D9D3EA; border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; color: #1A1530">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</nav>
+<div id="mmenu" hidden class="mmenu" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-bottom: 1px solid #ECE8F4; box-shadow: 0 24px 40px -24px rgba(40,20,90,.3); padding: 12px 24px 24px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
+<a class="navlink" href="/fr/#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrammes</a>
+<a class="navlink" href="/fr/#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
+<a class="navlink" href="/fr/guides/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Guides</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — code source</a>
+<a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — site web</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+<a href="https://violetumleditor.github.io/product/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px">Lancer en ligne</a>
+<a href="https://sourceforge.net/projects/violet/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px">Télécharger</a>
+</div>
+</div>
+</header>
+
+<div class="docs-wrap">
+<button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu des guides — Les relations UML expliquées</span>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+<div class="docs">
+<nav class="dside" id="dside" aria-label="Menu des guides"><div class="sgroup"><p class="sgtitle">Guides UML</p><ul><li><a href="/fr/guides/">Présentation</a></li><li><a href="/fr/guides/what-is-uml.html">Qu’est-ce qu’UML ?</a></li><li><a href="/fr/guides/uml-relationships.html" aria-current="page">Les relations UML expliquées</a></li><li><a href="/fr/guides/class-diagram-tutorial.html">Tutoriel du diagramme de classes</a></li><li><a href="/fr/guides/sequence-diagram-tutorial.html">Tutoriel du diagramme de séquence</a></li><li><a href="/fr/guides/bpmn-vs-activity-diagram.html">BPMN ou diagramme d’activité ?</a></li></ul></div><div class="sgroup"><p class="sgtitle">Documentation</p><ul><li><a href="/fr/docs/">Guide utilisateur</a></li><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<main id="main" class="dmain">
+<article class="article">
+<p class="crumb"><a href="/fr/guides/">Guides</a> <span aria-hidden="true">/</span> 8 min de lecture</p>
+<h1>Les relations UML expliquées : association, agrégation, composition, héritage</h1>
+<p class="lead">Les six flèches du diagramme de classes côte à côte, avec pour chacune la question à se poser, et les multiplicités qui les rendent précises.</p>
+
+<p>Les boîtes d’un diagramme de classes sont faciles&nbsp;; c’est sur les traits qui les relient que l’on hésite. UML définit six relations entre classes. Elles se distinguent par le trait (plein ou pointillé) et par l’extrémité (rien, une flèche ouverte, un triangle creux, un losange creux ou plein). Les voici ensemble, avant de les détailler une à une.</p>
+<div class="diagram"><svg viewBox="0 0 900 290" role="img" aria-labelledby="relt" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><title id="relt">Les six relations UML entre classes</title><defs><marker id="relopen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#1A1530" stroke-width="1.4"/></marker><marker id="relfill" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1A1530"/></marker><marker id="reltri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L11,6 L0,12 z" fill="#FFFFFF" stroke="#1A1530" stroke-width="1.2"/></marker><marker id="reldia" viewBox="0 0 16 10" refX="15" refY="5" markerWidth="16" markerHeight="10" orient="auto-start-reverse"><path d="M0,5 L8,0 L16,5 L8,10 z" fill="#FFFFFF" stroke="#1A1530" stroke-width="1.2"/></marker><marker id="relfdia" viewBox="0 0 16 10" refX="15" refY="5" markerWidth="16" markerHeight="10" orient="auto-start-reverse"><path d="M0,5 L8,0 L16,5 L8,10 z" fill="#1A1530"/></marker></defs><text x="10" y="24" font-size="12.5" font-weight="700" fill="#6C4EBE">Association</text><rect x="10" y="36" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><rect x="300" y="36" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><text x="70.0" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Enseignant</text><text x="360.0" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Cours</text><line x1="130" y1="53.0" x2="300" y2="53.0" stroke="#1A1530" stroke-width="1.4" marker-end="url(#relopen)"/><text x="455" y="24" font-size="12.5" font-weight="700" fill="#6C4EBE">Dépendance</text><rect x="455" y="36" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><rect x="745" y="36" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><text x="515.0" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Rapport</text><text x="805.0" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Imprimante</text><line x1="575" y1="53.0" x2="745" y2="53.0" stroke="#1A1530" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#relopen)"/><text x="10" y="116" font-size="12.5" font-weight="700" fill="#6C4EBE">Héritage (généralisation)</text><rect x="10" y="128" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><rect x="300" y="128" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><text x="70.0" y="150" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Voiture</text><text x="360.0" y="150" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Véhicule</text><line x1="130" y1="145.0" x2="300" y2="145.0" stroke="#1A1530" stroke-width="1.4" marker-end="url(#reltri)"/><text x="455" y="116" font-size="12.5" font-weight="700" fill="#6C4EBE">Réalisation (implémente)</text><rect x="455" y="128" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><rect x="745" y="128" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><text x="515.0" y="150" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">StockageFichier</text><text x="805.0" y="150" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">«interface» Stockage</text><line x1="575" y1="145.0" x2="745" y2="145.0" stroke="#1A1530" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#reltri)"/><text x="10" y="208" font-size="12.5" font-weight="700" fill="#6C4EBE">Agrégation</text><rect x="10" y="220" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><rect x="300" y="220" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><text x="70.0" y="242" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Joueur</text><text x="360.0" y="242" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Équipe</text><line x1="130" y1="237.0" x2="300" y2="237.0" stroke="#1A1530" stroke-width="1.4" marker-end="url(#reldia)"/><text x="455" y="208" font-size="12.5" font-weight="700" fill="#6C4EBE">Composition</text><rect x="455" y="220" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><rect x="745" y="220" width="120" height="34" rx="3" fill="#F7F4FD" stroke="#6C4EBE" stroke-width="1.5"/><text x="515.0" y="242" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Pièce</text><text x="805.0" y="242" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1A1530">Bâtiment</text><line x1="575" y1="237.0" x2="745" y2="237.0" stroke="#1A1530" stroke-width="1.4" marker-end="url(#relfdia)"/></svg></div>
+<p class="figcap">De gauche à droite, lisez chaque trait comme une phrase&nbsp;: <em>un Enseignant est associé à un Cours</em>, <em>une Voiture est un Véhicule</em>, <em>une Pièce fait partie d’un Bâtiment</em>.</p>
+<h2 id="association">L’association&nbsp;: «&nbsp;connaît&nbsp;»</h2>
+<p>Une association, simple trait plein, indique que les objets d’une classe sont reliés durablement à ceux d’une autre&nbsp;: un enseignant donne des cours, un client passe des commandes. Dans le code, une association devient le plus souvent un attribut&nbsp;: la classe <code>Enseignant</code> contient une liste de <code>Cours</code>.</p>
+<p>Une pointe de flèche sur le trait, la <em>navigabilité</em>, indique quel côté connaît l’autre. Sans flèche, l’association se lit dans les deux sens, ou le sens n’est simplement pas encore décidé, ce qui convient très bien en analyse. Vous pouvez nommer l’association (<em>enseigne</em>) et les rôles à chaque extrémité (<em>enseignant</em>, <em>cours</em>) pour qu’elle se lise comme une phrase.</p>
+<p><strong>Question à se poser&nbsp;:</strong> un objet doit-il se souvenir de l’autre au-delà d’un simple appel de méthode&nbsp;? Si oui, c’est une association.</p>
+<h2 id="multiplicity">Les multiplicités&nbsp;: combien&nbsp;?</h2>
+<p>Les nombres placés à chaque extrémité d’une association indiquent combien d’objets peuvent être reliés à un objet de l’autre côté. Ce sont eux qui transforment un trait vague en règle précise.</p>
+<table><thead><tr><th>Notation</th><th>Signification</th><th>Exemple</th></tr></thead><tbody>
+<tr><td><code>1</code></td><td>exactement un</td><td>une commande appartient à exactement un client</td></tr>
+<tr><td><code>0..1</code></td><td>zéro ou un</td><td>un salarié a au plus une voiture de fonction</td></tr>
+<tr><td><code>*</code> ou <code>0..*</code></td><td>un nombre quelconque, éventuellement aucun</td><td>un client passe un nombre quelconque de commandes</td></tr>
+<tr><td><code>1..*</code></td><td>au moins un</td><td>une commande contient au moins une ligne</td></tr>
+<tr><td><code>2..4</code></td><td>un intervalle</td><td>une partie se joue à deux, trois ou quatre joueurs</td></tr>
+</tbody></table>
+<p>Une multiplicité se lit depuis l’extrémité <em>opposée</em>&nbsp;: dans <em>Client 1 —— * Commande</em>, le <code>*</code> près de <code>Commande</code> signifie «&nbsp;un client a un nombre quelconque de commandes&nbsp;», et le <code>1</code> près de <code>Client</code> «&nbsp;une commande a exactement un client&nbsp;». C’est l’erreur de lecture la plus courante&nbsp;: prenez le temps de prononcer la phrase.</p>
+<h2 id="dependency">La dépendance&nbsp;: «&nbsp;utilise, un instant&nbsp;»</h2>
+<p>Une dépendance, trait pointillé à flèche ouverte, est la relation la plus faible. Elle indique qu’une classe en utilise une autre de façon passagère, par exemple comme paramètre de méthode ou variable locale, sans en garder de référence. Un <code>Rapport</code> qui reçoit une <code>Imprimante</code> dans sa méthode <code>imprimer(i: Imprimante)</code> dépend d’<code>Imprimante</code>&nbsp;; il n’en possède pas.</p>
+<p><strong>Question à se poser&nbsp;:</strong> une modification de l’autre classe obligerait-elle celle-ci à changer, alors qu’elle ne la conserve pas&nbsp;? Si oui, sans lien durable, c’est une dépendance. Ne dessinez pas toutes les dépendances, seulement celles qui éclairent la conception.</p>
+<h2 id="inheritance">L’héritage (généralisation)&nbsp;: «&nbsp;est un&nbsp;»</h2>
+<p>L’héritage, trait plein terminé par un triangle creux pointé vers le parent, indique qu’une classe est un cas particulier d’une autre&nbsp;: une <code>Voiture</code> est un <code>Véhicule</code>. L’enfant hérite des attributs, opérations et relations du parent, et peut en ajouter ou en redéfinir.</p>
+<p><strong>Question à se poser&nbsp;:</strong> la phrase «&nbsp;tout X est un Y&nbsp;» est-elle vraie, toujours et sans exception&nbsp;? «&nbsp;Toute voiture est un véhicule&nbsp;» fonctionne. «&nbsp;Tout carré est un rectangle&nbsp;» semble juste, mais ne tient plus dès qu’un rectangle peut changer de largeur indépendamment de sa hauteur&nbsp;: c’est le piège classique. Dans le doute, préférez une association&nbsp;: l’héritage est le couplage le plus fort qui soit.</p>
+<h2 id="realization">La réalisation&nbsp;: «&nbsp;implémente&nbsp;»</h2>
+<p>La réalisation, trait pointillé à triangle creux, relie une classe à une interface qu’elle implémente&nbsp;: <code>StockageFichier</code> implémente l’interface <code>Stockage</code>. L’interface définit des opérations, la classe les fournit. Même triangle que l’héritage, mais en pointillés, car la classe hérite d’un contrat et non d’une implémentation.</p>
+<h2 id="aggregation">L’agrégation&nbsp;: «&nbsp;possède, mais peut s’en passer&nbsp;»</h2>
+<p>L’agrégation, association avec un losange creux du côté du tout, décrit un tout fait de parties qui ont leur propre vie&nbsp;: une équipe est faite de joueurs, mais un joueur existe avant d’y entrer et après l’avoir quittée, et peut appartenir à plusieurs équipes.</p>
+<p>La spécification UML elle-même donne très peu de sens à l’agrégation par rapport à une simple association, et bien des modélisateurs expérimentés l’évitent. Ne l’employez que si elle aide vraiment le lecteur à voir un tout et ses parties.</p>
+<h2 id="composition">La composition&nbsp;: «&nbsp;est fait de, et disparaît avec&nbsp;»</h2>
+<p>La composition, losange plein du côté du tout, est une forme forte de possession&nbsp;: la partie n’appartient qu’à un seul tout à la fois, et disparaît avec lui. Un bâtiment est composé de pièces&nbsp;; démolissez le bâtiment, les pièces n’existent plus. Une commande est composée de lignes de commande&nbsp;: une ligne n’a pas de sens hors de sa commande.</p>
+<p><strong>Question à se poser&nbsp;:</strong> si je supprime le tout, faut-il supprimer les parties&nbsp;? Si oui, et qu’une partie ne peut jamais être partagée entre deux touts, c’est une composition. La multiplicité du côté du tout vaut alors toujours <code>1</code> (ou <code>0..1</code>).</p>
+<h2 id="choose">Choisir la bonne relation</h2>
+<p>Posez les questions dans cet ordre et arrêtez-vous au premier «&nbsp;oui&nbsp;»&nbsp;:</p>
+<ol>
+<li>Tout X est-il une sorte de Y&nbsp;? <strong>Héritage</strong> (ou <strong>réalisation</strong> si Y est une interface).</li>
+<li>X est-il une partie qui ne peut exister sans son Y, et n’appartient qu’à lui&nbsp;? <strong>Composition</strong>.</li>
+<li>X garde-t-il un lien durable avec Y&nbsp;? <strong>Association</strong>, éventuellement une agrégation si l’idée de tout et de parties compte.</li>
+<li>X utilise-t-il Y seulement brièvement&nbsp;? <strong>Dépendance</strong>.</li>
+</ol>
+<div class="callout callout-tip"><strong>Astuce</strong> Dans Violet, l’agrégation et la composition se tracent en faisant glisser de la partie vers le tout&nbsp;: le losange apparaît sur l’élément où vous relâchez. L’héritage se trace de l’enfant vers le parent. Voir <a href="/fr/docs/links.html">Relier des éléments</a>.</div>
+<h2 id="mistakes">Erreurs fréquentes</h2>
+<ul>
+<li><strong>Des flèches à l’envers.</strong> Le triangle pointe vers le parent, le losange se place sur le tout.</li>
+<li><strong>L’héritage pour réutiliser du code.</strong> Si la phrase «&nbsp;est un&nbsp;» est fausse, partagez le code par une association ou une classe utilitaire.</li>
+<li><strong>De la composition partout.</strong> Un client n’est pas composé de commandes&nbsp;: supprimer un compte client conserve généralement les commandes pour la comptabilité.</li>
+<li><strong>Des multiplicités absentes.</strong> Une association sans multiplicités cache l’information la plus utile. Ajoutez-les, au moins sur les liens importants.</li>
+</ul>
+<p>Prêt à mettre tout cela en pratique&nbsp;? Le <a href="/fr/guides/class-diagram-tutorial.html">tutoriel du diagramme de classes</a> construit un modèle complet à partir d’une courte description.</p>
+
+<nav class="pager" aria-label="Previous / Next"><a class="pn prev" href="/fr/guides/what-is-uml.html"><span>← Précédent</span><strong>Qu’est-ce qu’UML ?</strong></a><a class="pn next" href="/fr/guides/class-diagram-tutorial.html"><span>Suivant →</span><strong>Tutoriel du diagramme de classes</strong></a></nav>
+<p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/guides/uml-relationships.html">Modifier cette page sur GitHub</a></p>
+</article>
+<div class="tocside"><nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#association">L’association&nbsp;: «&nbsp;connaît&nbsp;»</a></li><li><a href="#multiplicity">Les multiplicités&nbsp;: combien&nbsp;?</a></li><li><a href="#dependency">La dépendance&nbsp;: «&nbsp;utilise, un instant&nbsp;»</a></li><li><a href="#inheritance">L’héritage (généralisation)&nbsp;: «&nbsp;est un&nbsp;»</a></li><li><a href="#realization">La réalisation&nbsp;: «&nbsp;implémente&nbsp;»</a></li><li><a href="#aggregation">L’agrégation&nbsp;: «&nbsp;possède, mais peut s’en passer&nbsp;»</a></li><li><a href="#composition">La composition&nbsp;: «&nbsp;est fait de, et disparaît avec&nbsp;»</a></li><li><a href="#choose">Choisir la bonne relation</a></li><li><a href="#mistakes">Erreurs fréquentes</a></li></ul></nav><aside class="adslot adtoc" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span></div><div class="adw"><ins class="adsbygoogle" style="display:inline-block;width:200px;height:200px" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside></div>
+</main>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer style="background: #0F0C1F; color: #BEB8D3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
+</div>
+<nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product/" style="color: #BEB8D3">Lancer en ligne</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/guides/" style="color: #BEB8D3">Guides UML</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
+</div>
+<div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
+<span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

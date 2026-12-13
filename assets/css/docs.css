@@ -58,3 +58,4 @@
 .figcap{margin:0 0 24px;font-size:13.5px;color:#5B5671}
 /* About and privacy pages: no side menu */
 .dmain.legal{justify-content:center}
+blockquote.callout{margin-left:0;margin-right:0;font-style:italic;color:#2E2848}

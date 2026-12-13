@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# The online editor (/product/) stays crawlable so that search engines can read
+# its "noindex" tag: it is an application, not content.
+
 Sitemap: https://violetumleditor.github.io/sitemap.xml
