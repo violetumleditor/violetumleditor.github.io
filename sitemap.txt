@@ -1,5 +1,5 @@
 https://violetumleditor.github.io/
-https://violetumleditor.github.io/about.html
+https://violetumleditor.github.io/ai-skill.html
 https://violetumleditor.github.io/docs/
 https://violetumleditor.github.io/docs/activity-diagram.html
 https://violetumleditor.github.io/docs/bpmn-diagram.html
@@ -19,8 +19,6 @@ https://violetumleditor.github.io/docs/shortcuts.html
 https://violetumleditor.github.io/docs/state-diagram.html
 https://violetumleditor.github.io/docs/use-case-diagram.html
 https://violetumleditor.github.io/fr/
-https://violetumleditor.github.io/fr/a-propos.html
-https://violetumleditor.github.io/fr/confidentialite.html
 https://violetumleditor.github.io/fr/docs/
 https://violetumleditor.github.io/fr/docs/activity-diagram.html
 https://violetumleditor.github.io/fr/docs/bpmn-diagram.html
@@ -39,16 +37,4 @@ https://violetumleditor.github.io/fr/docs/sequence-diagram.html
 https://violetumleditor.github.io/fr/docs/shortcuts.html
 https://violetumleditor.github.io/fr/docs/state-diagram.html
 https://violetumleditor.github.io/fr/docs/use-case-diagram.html
-https://violetumleditor.github.io/fr/guides/
-https://violetumleditor.github.io/fr/guides/bpmn-vs-activity-diagram.html
-https://violetumleditor.github.io/fr/guides/class-diagram-tutorial.html
-https://violetumleditor.github.io/fr/guides/sequence-diagram-tutorial.html
-https://violetumleditor.github.io/fr/guides/uml-relationships.html
-https://violetumleditor.github.io/fr/guides/what-is-uml.html
-https://violetumleditor.github.io/guides/
-https://violetumleditor.github.io/guides/bpmn-vs-activity-diagram.html
-https://violetumleditor.github.io/guides/class-diagram-tutorial.html
-https://violetumleditor.github.io/guides/sequence-diagram-tutorial.html
-https://violetumleditor.github.io/guides/uml-relationships.html
-https://violetumleditor.github.io/guides/what-is-uml.html
-https://violetumleditor.github.io/privacy.html
+https://violetumleditor.github.io/fr/skill-ia.html
