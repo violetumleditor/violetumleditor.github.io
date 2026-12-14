@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Violet — free, lightweight diagram editor</title>
-<meta name="description" content="Violet is a free, open-source and lightweight diagram editor: class, sequence, activity, state, object, use case and BPMN process diagrams, on your desktop or in your browser.">
+<meta name="description" content="Violet is a free, open-source and lightweight diagram editor: UML, BPMN, database, flowchart, org chart, network architecture, wireframe, building plan, electrical and electronic schematics, on your desktop or in your browser.">
 <link rel="canonical" href="https://violetumleditor.github.io/">
 <link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/">
 <link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/">
 <link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Violet — free, lightweight diagram editor">
-<meta property="og:description" content="Violet is a free, open-source and lightweight diagram editor: class, sequence, activity, state, object, use case and BPMN process diagrams, on your desktop or in your browser.">
+<meta property="og:description" content="Violet is a free, open-source and lightweight diagram editor: UML, BPMN, database, flowchart, org chart, network architecture, wireframe, building plan, electrical and electronic schematics, on your desktop or in your browser.">
 <meta property="og:url" content="https://violetumleditor.github.io/">
 <meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
 <meta property="og:locale" content="en_US">
@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Violet UML Editor","alternateName":"Violet","applicationCategory":"DesignApplication","operatingSystem":"Windows, macOS, Linux, Web browser","url":"https://violetumleditor.github.io/","downloadUrl":"https://sourceforge.net/projects/violet/","license":"https://www.gnu.org/licenses/gpl-3.0.html","image":"https://violetumleditor.github.io/assets/img/og-image.png","inLanguage":["en","fr","de"],"description":"Free, open-source and lightweight UML and BPMN diagram editor, on your desktop or in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Violet","url":"https://violetumleditor.github.io/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Violet UML Editor","alternateName":"Violet","applicationCategory":"DesignApplication","operatingSystem":"Windows, macOS, Linux, Web browser","url":"https://violetumleditor.github.io/","downloadUrl":"https://sourceforge.net/projects/violet/","license":"https://www.gnu.org/licenses/gpl-3.0.html","image":"https://violetumleditor.github.io/assets/img/og-image.png","inLanguage":["en","fr","de"],"description":"Free, open-source and lightweight diagram editor: UML, BPMN, database, flowchart, org chart, network, wireframe, building plan, electrical and electronic schematics, on your desktop or in your browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Violet","url":"https://violetumleditor.github.io/"}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
 <script defer src="/assets/js/site.js"></script>
 </head>
@@ -42,7 +42,7 @@
 <a class="navlink" href="#diagrams">Diagrams</a>
 <a class="navlink" href="#features">Features</a>
 <a class="navlink" href="/docs/">Documentation</a>
-<a class="navlink" href="/guides/">Guides</a>
+<a class="navlink" href="/ai-skill.html">AI Skill</a>
 <a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
 GitHub</a>
@@ -65,7 +65,7 @@ Download</a>
 <a class="navlink" href="#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrams</a>
 <a class="navlink" href="#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Features</a>
 <a class="navlink" href="/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
-<a class="navlink" href="/guides/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Guides</a>
+<a class="navlink" href="/ai-skill.html" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">AI Skill</a>
 <a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — source code</a>
 <a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — website</a>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
@@ -82,7 +82,7 @@ Download</a>
 <div style="max-width: 840px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E3DCF5; font-size: 13px; font-weight: 600; color: #4C1D95; text-align: left">
 <span style="flex-shrink: 0; padding: 2px 8px; border-radius: 999px; background: #6C4EBE; color: #FFFFFF; font-size: 11px; letter-spacing: .04em">NEW</span>
-BPMN process diagrams and a brand-new interface, in your browser too</span>
+Sixteen kinds of diagrams, and an AI skill that draws them for you</span>
 <h1 class="h1" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 68px; line-height: 1.02; letter-spacing: -0.035em; color: #1A1530">All your diagrams,<br>drawn in <span style="color: #6C4EBE">seconds.</span></h1>
 <p class="lead" style="margin: 0; font-size: 19px; line-height: 1.6; color: #4A4560; max-width: 640px">Violet is a free, open-source and lightweight diagram editor. Pick an element from the palette, drop it on the canvas, link it to the others. That’s it — on your desktop or in your browser.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">
@@ -400,7 +400,7 @@ Download for desktop</a>
 <!-- ============ FACT STRIP ============ -->
 <section aria-label="Key facts" style="border-bottom: 1px solid #ECE8F4; background: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
-<div style="display: flex; align-items: center; gap: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #6D28D9">7</span><span style="font-size: 14px; line-height: 1.4; color: #4A4560">types of<br>diagrams</span></div>
+<div style="display: flex; align-items: center; gap: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #6D28D9">16</span><span style="font-size: 14px; line-height: 1.4; color: #4A4560">types of<br>diagrams</span></div>
 <div style="display: flex; align-items: center; gap: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #6D28D9">0</span><span style="font-size: 14px; line-height: 1.4; color: #4A4560">install needed<br>for the web edition</span></div>
 <div style="display: flex; align-items: center; gap: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #6D28D9">3</span><span style="font-size: 14px; line-height: 1.4; color: #4A4560">interface languages<br>EN · FR · DE</span></div>
 <div style="display: flex; align-items: center; gap: 14px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; color: #6D28D9">GPL</span><span style="font-size: 14px; line-height: 1.4; color: #4A4560">free &amp; open source<br>forever</span></div>
@@ -411,12 +411,16 @@ Download for desktop</a>
 <section id="diagrams" style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 112px 24px 104px; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-direction: column; gap: 16px; max-width: 680px">
 <span style="font-size: 13px; font-weight: 700; letter-spacing: .12em; color: #6D28D9">SUPPORTED DIAGRAMS</span>
-<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.08; letter-spacing: -0.03em">Seven diagrams.<br>One way of working.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4560">Every diagram shares the same palette-and-canvas workflow. Learn one, and you already know the other six.</p>
+<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.08; letter-spacing: -0.03em">Sixteen diagrams.<br>One way of working.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4560">UML, business processes, databases, networks, mockups, plans and schematics: every diagram shares the same palette-and-canvas workflow. Learn one, and you already know the others.</p>
 </div>
 
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #1A1530">Software &amp; IT</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5B5671">Model, document and design software and the infrastructure it runs on.</p>
+</div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
-
 <!-- Class -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -431,12 +435,11 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Class diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Class diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Classes, interfaces and packages, with inheritance, association, composition and dependency links.</p>
 <a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
 </div>
 </article>
-
 <!-- Sequence -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -450,12 +453,11 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Sequence diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Sequence diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Lifelines, activation bars and messages that show how objects talk to each other over time.</p>
 <a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
 </div>
 </article>
-
 <!-- Activity -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -473,12 +475,11 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Activity diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Activity diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Actions, decisions, synchronization bars and signals to describe any workflow, step by step.</p>
 <a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
 </div>
 </article>
-
 <!-- State -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -502,12 +503,11 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">State diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">State diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">States and transitions that model the whole lifecycle of an object, from start to finish.</p>
 <a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
 </div>
 </article>
-
 <!-- Object -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -523,12 +523,11 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Object diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Object diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Snapshots of concrete objects, their field values and the links between them at a given moment.</p>
 <a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
 </div>
 </article>
-
 <!-- Use case -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -545,12 +544,87 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Use case diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Use case diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Actors, use cases and system boundaries to capture what your users really need.</p>
 <a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
 </div>
 </article>
+<!-- erd -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated database diagram: a customer table linked to an order table by a one-to-many relationship" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><rect x="16" y="30" width="122" height="82" rx="3" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><rect x="16.6" y="30.6" width="120.8" height="21" fill="#EEE8FC"/><line x1="16" y1="52" x2="138" y2="52" stroke="#1A1530"/><text x="77" y="45" text-anchor="middle" font-weight="700">customer</text>
+<text x="24" y="67" fill="#6D28D9" font-size="8" font-weight="700">PK</text><text x="42" y="67">id</text><text x="130" y="67" text-anchor="end" fill="#5B5671" font-size="8.5">INTEGER</text>
+<text x="42" y="85">name</text><text x="130" y="85" text-anchor="end" fill="#5B5671" font-size="8.5">VARCHAR</text>
+<text x="42" y="103">email</text><text x="130" y="103" text-anchor="end" fill="#5B5671" font-size="8.5">VARCHAR</text></g>
+<g class="a2"><rect x="184" y="56" width="122" height="100" rx="3" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><rect x="184.6" y="56.6" width="120.8" height="21" fill="#EEE8FC"/><line x1="184" y1="78" x2="306" y2="78" stroke="#1A1530"/><text x="245" y="71" text-anchor="middle" font-weight="700">order</text>
+<text x="192" y="93" fill="#6D28D9" font-size="8" font-weight="700">PK</text><text x="210" y="93">id</text><text x="298" y="93" text-anchor="end" fill="#5B5671" font-size="8.5">INTEGER</text>
+<text x="192" y="111" fill="#6D28D9" font-size="8" font-weight="700">FK</text><text x="210" y="111">customer_id</text>
+<text x="210" y="129">created</text><text x="298" y="129" text-anchor="end" fill="#5B5671" font-size="8.5">DATE</text>
+<text x="210" y="147">total</text><text x="298" y="147" text-anchor="end" fill="#5B5671" font-size="8.5">DECIMAL</text></g>
+<path class="dk d3" pathLength="100" d="M138 63 H161 V107 H184" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a4" fill="none" stroke="#1A1530" stroke-width="1.2"><path d="M144 57 V69 M148 57 V69"/><path d="M172 101 V113 M174 107 L184 101 M174 107 L184 113 M174 107 H184"/></g>
+<rect class="a5" x="185" y="98" width="120" height="18" fill="#6D28D9" fill-opacity=".12" stroke="#6D28D9" stroke-width="1.4"/>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Database diagram (ERD) <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Tables, columns with their types and keys, and crow’s foot relationships, linked column to column.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+<!-- network -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated network architecture: the internet, a firewall in a DMZ, two web servers and a database in a LAN" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><path d="M22 106 a14 14 0 0 1 4 -27 a18 18 0 0 1 33 -6 a13 13 0 0 1 14 18 a10 10 0 0 1 -3 15 z" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><text x="46" y="98" text-anchor="middle">Internet</text></g>
+<path class="dk d2" pathLength="100" d="M73 92 H116" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a2"><rect x="98" y="34" width="76" height="122" rx="6" fill="#fff" fill-opacity=".6" stroke="#8A85A0" stroke-width="1.1" stroke-dasharray="4 3"/><text x="106" y="48" fill="#5B5671" font-weight="700">DMZ</text>
+<rect x="116" y="76" width="40" height="32" rx="2" fill="#FBC7B7" stroke="#1A1530" stroke-width="1.2"/><path d="M116 87 H156 M116 97 H156 M129 76 V87 M143 76 V87 M122 87 V97 M136 87 V97 M150 87 V97 M129 97 V108 M143 97 V108" stroke="#1A1530" stroke-width=".9"/><text x="136" y="124" text-anchor="middle">Firewall</text></g>
+<path class="dk d3" pathLength="100" d="M156 92 H194 V56 H212 M194 92 V128 H212" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a3"><rect x="186" y="14" width="128" height="166" rx="6" fill="#fff" fill-opacity=".6" stroke="#8A85A0" stroke-width="1.1" stroke-dasharray="4 3"/><text x="194" y="28" fill="#5B5671" font-weight="700">LAN</text>
+<g fill="#fff" stroke="#1A1530" stroke-width="1.2"><rect x="212" y="40" width="40" height="32" rx="2"/><rect x="212" y="112" width="40" height="32" rx="2"/></g><g stroke="#1A1530" stroke-width=".9"><path d="M212 51 H252 M212 61 H252 M212 123 H252 M212 133 H252"/></g><g fill="#6D28D9"><circle cx="218" cy="46" r="1.6"/><circle cx="218" cy="118" r="1.6"/></g><text x="232" y="84" text-anchor="middle">web 1</text><text x="232" y="156" text-anchor="middle">web 2</text></g>
+<path class="dk d4" pathLength="100" d="M252 56 H284 V72 M252 128 H284 V112" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a4"><path d="M268 76 a16 5 0 0 1 32 0 v32 a16 5 0 0 1 -32 0 z" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><path d="M268 76 a16 5 0 0 0 32 0" fill="none" stroke="#6D28D9" stroke-width="1.4"/><text x="284" y="98" text-anchor="middle" font-size="9">SQL</text></g>
+<g class="a5"><text x="95" y="86" text-anchor="end" fill="#6D28D9" font-size="8.5">HTTPS</text></g>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">IT &amp; network architecture <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Servers, network devices, cloud services and datacenter racks, grouped by zone, with their flows.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+<!-- mockup -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated interface mockup: a sign-up form in a browser window, with fields, a check box and a button" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><rect x="34" y="8" width="252" height="174" rx="7" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><path d="M34 15 a7 7 0 0 1 7 -7 H279 a7 7 0 0 1 7 7 V28 H34 z" fill="#EEE8FC" stroke="#1A1530" stroke-width="1.2"/><g fill="#8A85A0"><circle cx="46" cy="18" r="2.6"/><circle cx="55" cy="18" r="2.6"/><circle cx="64" cy="18" r="2.6"/></g><rect x="80" y="12" width="150" height="12" rx="6" fill="#fff" stroke="#8A85A0"/><text x="88" y="21" font-size="8" fill="#5B5671">example.com/sign-up</text></g>
+<g class="a2"><text x="52" y="50" font-size="9.5" fill="#5B5671">Name</text><rect x="52" y="55" width="140" height="20" rx="3" fill="#fff" stroke="#8A85A0" stroke-width="1.1"/><text x="59" y="69">Ada Lovelace</text></g>
+<g class="a3"><text x="52" y="92" font-size="9.5" fill="#5B5671">Email</text><rect x="52" y="97" width="140" height="20" rx="3" fill="#fff" stroke="#8A85A0" stroke-width="1.1"/><text x="59" y="111" fill="#A39CB8">ada@example.com</text></g>
+<g class="a4"><rect x="52" y="128" width="11" height="11" rx="2" fill="#6D28D9"/><path d="M54.5 133.5 l2.5 2.5 l4 -5" fill="none" stroke="#fff" stroke-width="1.5"/><text x="69" y="137">I accept the terms</text></g>
+<g class="a5"><rect x="52" y="150" width="78" height="22" rx="5" fill="#6C4EBE"/><text x="91" y="165" text-anchor="middle" fill="#fff" font-weight="600">Sign up</text></g>
+<g class="a6"><rect x="210" y="55" width="58" height="62" rx="3" fill="#fff" stroke="#8A85A0" stroke-width="1.1"/><path d="M210 55 L268 117 M268 55 L210 117" stroke="#C9C3DC"/><text x="239" y="132" text-anchor="middle" font-size="8.5" fill="#5B5671">photo</text></g>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Interface mockup <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Wireframes of windows, web pages, phones and dialogs: buttons, fields, lists, tabs and more.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+</div>
+</div>
 
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #1A1530">Process &amp; organization</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5B5671">Explain how work flows and who does what.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
 <!-- BPMN -->
 <article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
 <div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
@@ -569,12 +643,175 @@ Download for desktop</a>
 </g></svg>
 </div>
 <div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
-<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">BPMN process diagram</h3>
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">BPMN process diagram</h4>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Participants, lanes, tasks, decisions and messages to map a business process from start to finish.</p>
 <a href="/docs/bpmn-diagram.html" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Read the guide →</a>
 </div>
 </article>
+<!-- flowchart -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated flowchart: start, read input, a valid? decision, save, end" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><rect x="8" y="78" width="54" height="26" rx="13" fill="#EEE8FC" stroke="#1A1530" stroke-width="1.2"/><text x="35" y="95" text-anchor="middle" font-weight="600">Start</text></g>
+<path class="dk d2" pathLength="100" d="M62 91 H84" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a2"><polyline points="78,87 84,91 78,95" fill="none" stroke="#1A1530" stroke-width="1.2"/><rect x="85" y="76" width="70" height="30" rx="2" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><text x="120" y="94" text-anchor="middle">Read input</text></g>
+<path class="dk d3" pathLength="100" d="M155 91 H175" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a3"><polyline points="169,87 175,91 169,95" fill="none" stroke="#1A1530" stroke-width="1.2"/><polygon points="199,67 223,91 199,115 175,91" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><text x="199" y="94" text-anchor="middle" font-size="9">valid?</text></g>
+<path class="dk d4" pathLength="100" d="M223 91 H243" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a4"><polyline points="237,87 243,91 237,95" fill="none" stroke="#1A1530" stroke-width="1.2"/><text x="231" y="84" text-anchor="middle" fill="#6D28D9" font-size="9">yes</text><rect x="244" y="76" width="66" height="30" rx="2" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><text x="277" y="94" text-anchor="middle">Save</text></g>
+<path class="dk d5" pathLength="100" d="M199 115 V152 H120 V107" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a5"><polyline points="116,113 120,107 124,113" fill="none" stroke="#1A1530" stroke-width="1.2"/><text x="206" y="136" fill="#6D28D9" font-size="9">no</text></g>
+<path class="dk d6" pathLength="100" d="M277 106 V139" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a6"><polyline points="273,133 277,139 281,133" fill="none" stroke="#1A1530" stroke-width="1.2"/><rect x="250" y="140" width="54" height="26" rx="13" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><text x="277" y="157" text-anchor="middle" font-weight="600">End</text></g>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Flowchart <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Start, steps, decisions, data and documents to explain any procedure or algorithm.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+<!-- orgchart -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated organization chart: a CEO, three managers and an open position" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><rect x="114" y="10" width="92" height="40" rx="6" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><circle cx="131" cy="30" r="10" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.1"/><circle cx="131" cy="27" r="3.4" fill="#6D28D9"/><path d="M124 37 a7 6 0 0 1 14 0" fill="#6D28D9"/><text x="146" y="28" font-weight="600">Alice</text><text x="146" y="41" font-size="9" fill="#5B5671">CEO</text></g>
+<path class="dk d2" pathLength="100" d="M160 50 V70 H55 V90 M160 70 V90 M160 70 H265 V90" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a2"><rect x="9" y="90" width="92" height="40" rx="6" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><circle cx="26" cy="110" r="10" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.1"/><circle cx="26" cy="107" r="3.4" fill="#6D28D9"/><path d="M19 117 a7 6 0 0 1 14 0" fill="#6D28D9"/><text x="41" y="108" font-weight="600">Bruno</text><text x="41" y="121" font-size="9" fill="#5B5671">CTO</text></g>
+<g class="a3"><rect x="114" y="90" width="92" height="40" rx="6" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><circle cx="131" cy="110" r="10" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.1"/><circle cx="131" cy="107" r="3.4" fill="#6D28D9"/><path d="M124 117 a7 6 0 0 1 14 0" fill="#6D28D9"/><text x="146" y="108" font-weight="600">Chloé</text><text x="146" y="121" font-size="9" fill="#5B5671">CFO</text></g>
+<g class="a4"><rect x="219" y="90" width="92" height="40" rx="6" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><circle cx="236" cy="110" r="10" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.1"/><circle cx="236" cy="107" r="3.4" fill="#6D28D9"/><path d="M229 117 a7 6 0 0 1 14 0" fill="#6D28D9"/><text x="251" y="108" font-weight="600">David</text><text x="251" y="121" font-size="9" fill="#5B5671">Sales</text></g>
+<path class="dk d5" pathLength="100" d="M55 130 V146" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a5"><rect x="9" y="146" width="92" height="34" rx="6" fill="#fff" fill-opacity=".7" stroke="#8A85A0" stroke-width="1.1" stroke-dasharray="4 3"/><text x="55" y="167" text-anchor="middle" fill="#5B5671" font-style="italic">Open position</text></g>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Organization chart <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">People, managers, teams and open positions, with the reporting lines drawn for you.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+</div>
+</div>
 
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #1A1530">Plans &amp; engineering</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5B5671">Draw buildings and circuits with the symbols of the trade.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+<!-- floorplan -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated building plan: walls, partitions, doors, windows and three rooms with their areas" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><rect x="22" y="14" width="276" height="160" fill="none" stroke="#1A1530" stroke-width="5"/></g>
+<g class="a2"><path d="M178 14 V174 M178 104 H298" fill="none" stroke="#1A1530" stroke-width="3"/></g>
+<g class="a3"><rect x="176" y="124" width="5" height="32" fill="#FBFAFD"/><path d="M178 124 L208 124" stroke="#1A1530" stroke-width="1.4"/><path d="M208 124 A30 30 0 0 1 178 154" fill="none" stroke="#8A85A0" stroke-dasharray="2 2"/>
+<rect x="76" y="171" width="36" height="6" fill="#FBFAFD"/><path d="M76 174 L76 146" stroke="#1A1530" stroke-width="1.4"/><path d="M76 146 A28 28 0 0 1 104 174" fill="none" stroke="#8A85A0" stroke-dasharray="2 2"/></g>
+<g class="a4"><g fill="#fff" stroke="#1A1530" stroke-width="1"><rect x="56" y="11" width="64" height="6"/><rect x="214" y="11" width="52" height="6"/><rect x="295" y="124" width="6" height="34"/></g><path d="M56 14 H120 M214 14 H266 M298 124 V158" stroke="#1A1530" stroke-width=".8"/></g>
+<g class="a5"><text x="100" y="88" text-anchor="middle" font-weight="600">Living room</text><text x="100" y="102" text-anchor="middle" fill="#5B5671" font-size="9">24 m²</text>
+<text x="238" y="56" text-anchor="middle" font-weight="600">Bedroom</text><text x="238" y="70" text-anchor="middle" fill="#5B5671" font-size="9">12 m²</text>
+<text x="246" y="140" text-anchor="middle" font-weight="600">Bath</text><text x="246" y="154" text-anchor="middle" fill="#5B5671" font-size="9">6 m²</text></g>
+<rect class="a6" x="181" y="17" width="114" height="85" fill="#6D28D9" fill-opacity=".1" stroke="#6D28D9" stroke-width="1.4"/>
+<text class="a6" x="22" y="186" fill="#5B5671" font-size="8.5">Scale: 50 px = 1 m</text>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Building plan <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Walls, partitions, doors, windows, stairs and rooms to scale, for a flat, an office or a classroom.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+<!-- electrical -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated electrical schematic: a meter, a residual current device and three circuit breakers feeding sockets, lights and a heater" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><rect x="10" y="78" width="44" height="30" rx="2" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><text x="32" y="97" text-anchor="middle" font-weight="600">kWh</text><text x="32" y="72" text-anchor="middle" font-size="9" fill="#5B5671">Meter</text>
+<path d="M32 108 V128 M22 128 H42 M25 133 H39 M28 138 H36" fill="none" stroke="#1A1530" stroke-width="1.2"/></g>
+<path class="dk d2" pathLength="100" d="M54 93 H78" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a2"><path d="M78 93 H88 L106 84 M106 93 H124" fill="none" stroke="#1A1530" stroke-width="1.2"/><ellipse cx="97" cy="93" rx="15" ry="17" fill="none" stroke="#8A85A0" stroke-dasharray="3 2"/><text x="97" y="124" text-anchor="middle" font-size="9">RCD 30 mA</text></g>
+<path class="dk d3" pathLength="100" d="M124 93 H150 M150 40 V152" fill="none" stroke="#1A1530" stroke-width="2.4"/>
+<g class="a3"><path d="M150 44 H170 M170 44 L190 35 M190 44 H226" fill="none" stroke="#1A1530" stroke-width="1.2"/><path d="M167 41 l6 6 M173 41 l-6 6" stroke="#1A1530" stroke-width="1.2"/><text x="180" y="31" text-anchor="middle" font-size="9">Q1 · 16 A</text><path d="M226 44 H236 M236 35 A9 9 0 0 1 236 53" fill="none" stroke="#1A1530" stroke-width="1.2"/><text x="268" y="48" font-size="9.5">Sockets</text></g>
+<g class="a4"><path d="M150 96 H170 M170 96 L190 87 M190 96 H226" fill="none" stroke="#1A1530" stroke-width="1.2"/><path d="M167 93 l6 6 M173 93 l-6 6" stroke="#1A1530" stroke-width="1.2"/><text x="180" y="83" text-anchor="middle" font-size="9">Q2 · 10 A</text><circle cx="244" cy="96" r="9" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><path d="M237.6 89.6 L250.4 102.4 M250.4 89.6 L237.6 102.4" stroke="#1A1530" stroke-width="1.1"/><path d="M226 96 H235" stroke="#1A1530" stroke-width="1.2"/><text x="268" y="100" font-size="9.5">Lights</text></g>
+<g class="a5"><path d="M150 148 H170 M170 148 L190 139 M190 148 H226" fill="none" stroke="#1A1530" stroke-width="1.2"/><path d="M167 145 l6 6 M173 145 l-6 6" stroke="#1A1530" stroke-width="1.2"/><text x="180" y="135" text-anchor="middle" font-size="9">Q3 · 20 A</text><rect x="232" y="140" width="26" height="16" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><path d="M238 140 V156 M245 140 V156 M252 140 V156" stroke="#6D28D9"/><path d="M226 148 H232" stroke="#1A1530" stroke-width="1.2"/><text x="268" y="152" font-size="9.5">Heater</text></g>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Electrical schematic <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Meters, breakers, residual current devices, sockets, switches and lights, with standard symbols.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+<!-- electronic -->
+<article class="card" style="border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-direction: column">
+<div class="dots" style="height: 220px; border-bottom: 1px solid #EEEAF5; display: flex; align-items: center; justify-content: center; padding: 12px">
+<svg role="img" aria-label="Animated electronic schematic: a battery, a resistor and an LED in a loop, with the ground" viewBox="0 0 320 190" style="width: 100%; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><path d="M36 86 H64 M42 94 H58" stroke="#1A1530" stroke-width="1.6"/><text x="30" y="84" text-anchor="end" font-size="9">B1</text><text x="30" y="100" text-anchor="end" font-size="9" fill="#5B5671">9 V</text><text x="68" y="83" font-size="8" fill="#5B5671">+</text></g>
+<path class="dk d2" pathLength="100" d="M50 86 V40 H110" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a2"><path d="M110 40 l5 -8 l10 16 l10 -16 l10 16 l10 -16 l10 16 l5 -8" fill="none" stroke="#1A1530" stroke-width="1.2"/><text x="140" y="22" text-anchor="middle" font-size="9">R1 · 470 Ω</text></g>
+<path class="dk d3" pathLength="100" d="M170 40 H270 V70" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a3"><polygon points="258,70 282,70 270,90" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><path d="M258 90 H282" stroke="#6D28D9" stroke-width="1.6"/><path d="M286 76 l10 -6 M292 70 h4 v4 M286 86 l10 -6 M292 80 h4 v4" fill="none" stroke="#6D28D9"/><text x="252" y="84" text-anchor="end" font-size="9">D1 · LED</text></g>
+<path class="dk d4" pathLength="100" d="M270 90 V150 H50 V94" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a4"><path d="M160 150 V160 M148 160 H172 M152 165 H168 M156 170 H164" fill="none" stroke="#1A1530" stroke-width="1.2"/></g>
+<g class="a5"><path d="M200 34 H222 M216 30 l6 4 l-6 4" fill="none" stroke="#6D28D9" stroke-width="1.2"/><text x="211" y="28" text-anchor="middle" font-size="9" fill="#6D28D9">15 mA</text></g>
+</g></svg>
+</div>
+<div style="padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Electronic schematic <span style="vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #EEE8FC; color: #4C1D95; font: 600 11px Inter, sans-serif; letter-spacing: .04em">Preview</span></h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560; flex-grow: 1">Resistors, capacitors, diodes, transistors, logic gates and ICs, wired pin to pin.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+<!-- blank -->
+<article class="card" style="grid-column: 1 / -1; border: 1px solid #E6E1F0; border-radius: 16px; background: #FFFFFF; overflow: hidden; display: flex; flex-wrap: wrap">
+<div class="dots" style="flex: 1 1 320px; min-height: 220px; display: flex; align-items: center; justify-content: center; padding: 12px; border-right: 1px solid #EEEAF5">
+<svg role="img" aria-label="Animated blank diagram: an idea linked to free shapes, a note, a cloud and a speech bubble" viewBox="0 0 320 190" style="width: 100%; max-width: 380px; height: 100%">
+<g font-family="Inter, sans-serif" font-size="10" fill="#1A1530">
+<g class="a1"><ellipse cx="160" cy="95" rx="46" ry="24" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><text x="160" y="99" text-anchor="middle" font-weight="700">Idea</text></g>
+<path class="dk d2" pathLength="100" d="M118 84 L80 52" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a2"><rect x="14" y="26" width="76" height="28" rx="4" fill="#FFFCD4" stroke="#1A1530" stroke-width="1.2"/><text x="52" y="44" text-anchor="middle">Why?</text></g>
+<path class="dk d3" pathLength="100" d="M202 84 L240 52" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a3"><path d="M236 52 a12 12 0 0 1 6 -22 a16 16 0 0 1 30 -4 a12 12 0 0 1 20 10 a10 10 0 0 1 -4 16 z" fill="#C1EBFB" stroke="#1A1530" stroke-width="1.2"/><text x="264" y="45" text-anchor="middle">How?</text></g>
+<path class="dk d4" pathLength="100" d="M160 119 V140" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g class="a4"><path d="M118 141 H202 a6 6 0 0 1 6 6 V166 a6 6 0 0 1 -6 6 H150 l-10 10 v-10 H118 a6 6 0 0 1 -6 -6 V147 a6 6 0 0 1 6 -6 z" fill="#E0EECB" stroke="#1A1530" stroke-width="1.2"/><text x="160" y="160" text-anchor="middle">Who?</text></g>
+<g class="a5"><polygon points="20,120 52,120 60,136 52,152 20,152 28,136" fill="#FBCFD2" stroke="#1A1530" stroke-width="1.2"/><polygon points="268,120 300,136 268,152" fill="#FEE3C6" stroke="#1A1530" stroke-width="1.2"/></g>
+</g></svg>
+</div>
+<div style="flex: 1 1 320px; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 10px">
+<h4 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: -0.01em">Blank diagram</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4560">No notation, just basic shapes, texts, images and arrows: concept maps, timelines, block diagrams, posters… for everything that fits no other diagram.</p>
+<a href="https://violetumleditor.github.io/product/" style="font-size: 14.5px; font-weight: 600; margin-top: 6px">Try it online →</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ============ AI SKILL ============ -->
+<section id="ai-skill" style="background: #15112A; color: #FFFFFF">
+<div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .12em; color: #C4B5FD">AI SKILL</span>
+<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.08; letter-spacing: -0.03em">Describe it. Your AI draws it.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #BEB8D3">Add the Violet skill to your AI assistant, type <strong>/violet</strong> and describe the diagram you need. The assistant writes a real Violet file, shows it to you in the conversation, corrects it on request, and you finish it in Violet.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li style="display: flex; gap: 10px; font-size: 15.5px; line-height: 1.5; color: #E4DEF5"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Works with any assistant that reads skills</span></li><li style="display: flex; gap: 10px; font-size: 15.5px; line-height: 1.5; color: #E4DEF5"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>All sixteen diagram types, with their rules</span></li><li style="display: flex; gap: 10px; font-size: 15.5px; line-height: 1.5; color: #E4DEF5"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Preview of the diagram right in the conversation</span></li><li style="display: flex; gap: 10px; font-size: 15.5px; line-height: 1.5; color: #E4DEF5"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A <span style="font-family: 'JetBrains Mono', monospace; font-size: 13.5px">.violet.html</span> file, ready to open in Violet</span></li></ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/ai-skill.html" style="height: 50px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 12px; background: #FFFFFF; color: #1A1530; font-weight: 600; font-size: 15.5px">Discover the AI skill</a>
+<a href="https://violetumleditor.github.io/product/get-skill.html" style="height: 50px; padding: 0 22px; display: inline-flex; align-items: center; gap: 8px; border-radius: 12px; border: 1px solid #4A4268; color: #FFFFFF; font-weight: 600; font-size: 15.5px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Get the skill</a>
+</div>
+</div>
+<div role="img" aria-label="An AI conversation: the user asks for a library database, the assistant answers with a Violet diagram" style="flex: 1 1 420px; min-width: 0; max-width: 520px; margin: 0 auto; border-radius: 16px; background: #211C3A; border: 1px solid #2B2545; padding: 22px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.6)">
+<div style="align-self: flex-end; max-width: 88%; padding: 12px 14px; border-radius: 14px 14px 4px 14px; background: #6C4EBE; font-size: 14.5px; line-height: 1.5"><span style="font-family: 'JetBrains Mono', monospace; font-weight: 500; color: #E9E3FF">/violet</span> Draw the database of a small library: books, authors, members and loans.</div>
+<div style="max-width: 94%; padding: 12px 14px; border-radius: 14px 14px 14px 4px; background: #2B2545; font-size: 14.5px; line-height: 1.5; color: #E4DEF5; display: flex; flex-direction: column; gap: 12px">
+<span>Here is <b>library.violet.html</b>: four tables, their keys and the relationships between them.</span>
+<svg aria-hidden="true" viewBox="0 0 284 142" style="width: 100%; height: auto; border-radius: 10px; background: #FBFAFD" font-family="Inter, sans-serif"><rect x="10" y="10" width="78" height="63" rx="3" fill="#fff" stroke="#1A1530"/><rect x="10.5" y="10.5" width="77" height="16" fill="#EEE8FC"/><text x="49" y="22" text-anchor="middle" font-size="9" font-weight="700" fill="#1A1530">book</text><text x="18" y="42" font-size="8.5" fill="#4A4560">id</text><text x="18" y="55" font-size="8.5" fill="#4A4560">title</text><text x="18" y="68" font-size="8.5" fill="#4A4560">author_id</text><rect x="10" y="86" width="78" height="50" rx="3" fill="#fff" stroke="#1A1530"/><rect x="10.5" y="86.5" width="77" height="16" fill="#EEE8FC"/><text x="49" y="98" text-anchor="middle" font-size="9" font-weight="700" fill="#1A1530">author</text><text x="18" y="118" font-size="8.5" fill="#4A4560">id</text><text x="18" y="131" font-size="8.5" fill="#4A4560">name</text><rect x="196" y="10" width="78" height="50" rx="3" fill="#fff" stroke="#1A1530"/><rect x="196.5" y="10.5" width="77" height="16" fill="#EEE8FC"/><text x="235" y="22" text-anchor="middle" font-size="9" font-weight="700" fill="#1A1530">member</text><text x="204" y="42" font-size="8.5" fill="#4A4560">id</text><text x="204" y="55" font-size="8.5" fill="#4A4560">name</text><rect x="103" y="48" width="78" height="63" rx="3" fill="#fff" stroke="#1A1530"/><rect x="103.5" y="48.5" width="77" height="16" fill="#EEE8FC"/><text x="142" y="60" text-anchor="middle" font-size="9" font-weight="700" fill="#1A1530">loan</text><text x="111" y="80" font-size="8.5" fill="#4A4560">id</text><text x="111" y="93" font-size="8.5" fill="#4A4560">book_id</text><text x="111" y="106" font-size="8.5" fill="#4A4560">member_id</text><path d="M10 115 H4 V65 H10 M88 39 H99 V90 H103 M196 39 H189 V103 H181" fill="none" stroke="#6D28D9" stroke-width="1.2"/></svg>
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 8px; background: #EEE8FC; color: #4C1D95; font-weight: 600; font-size: 13.5px">Open in Violet →</span>
+</div>
+</div>
 </div>
 </section>
 
@@ -640,16 +877,6 @@ Download for desktop</a>
 </section>
 
 <!-- ============ DOWNLOAD ============ -->
-<!-- ============ GUIDES ============ -->
-<section id="guides" style="max-width: 1200px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 104px 24px 104px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
-<span style="font: 600 13px Inter, sans-serif; letter-spacing: .12em; color: #6C4EBE">LEARN UML</span>
-<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 46px; line-height: 1.08; letter-spacing: -0.03em">Understand before you draw.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4560">Practical guides to UML and BPMN: the key concepts, step-by-step tutorials and the mistakes to avoid.</p>
-</div>
-<div class="gcards" style="margin: 0"><a class="gcard" href="/guides/what-is-uml.html"><strong>What is UML? A practical introduction</strong><span>What UML is, why it exists, the 14 diagram types sorted into structure and behavior, and the five diagrams worth learning first, with tips for students and developers.</span><em>7 min read →</em></a><a class="gcard" href="/guides/uml-relationships.html"><strong>UML relationships explained: association, aggregation, composition, inheritance</strong><span>Association, dependency, inheritance, realization, aggregation and composition in UML class diagrams: what each arrow means, how to read multiplicities, and how to choose.</span><em>8 min read →</em></a><a class="gcard" href="/guides/class-diagram-tutorial.html"><strong>Class diagram tutorial: model a library step by step</strong><span>A step-by-step UML class diagram tutorial: from a short description of a library to classes, attributes, operations, associations, composition and multiplicities, with the finished diagram.</span><em>9 min read →</em></a><a class="gcard" href="/guides/sequence-diagram-tutorial.html"><strong>Sequence diagram tutorial: an online card payment</strong><span>Learn UML sequence diagrams with a worked example: lifelines, synchronous messages, returns, activation bars, self-calls and alt fragments, applied to an online card payment.</span><em>8 min read →</em></a><a class="gcard" href="/guides/bpmn-vs-activity-diagram.html"><strong>BPMN or UML activity diagram: which one to choose?</strong><span>BPMN process diagrams and UML activity diagrams both describe workflows. Compare their audience, notation, events, swimlanes and messages, and learn when to use each, with examples.</span><em>7 min read →</em></a></div>
-<a href="/guides/" style="align-self: flex-start; font-weight: 600; color: #6C4EBE">All the guides →</a>
-</section>
 
 <section id="download" style="border-top: 1px solid #ECE8F4; background: #FFFFFF">
 <div class="sec" style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 112px; display: flex; flex-direction: column; gap: 48px">
@@ -701,7 +928,7 @@ Download for desktop</a>
 <p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">A free, open-source and lightweight diagram editor, for students, teachers and all professionals.</p>
 </div>
 <nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUCT</strong><a href="#diagrams" style="color: #BEB8D3">Diagrams</a><a href="#features" style="color: #BEB8D3">Features</a><a href="#download" style="color: #BEB8D3">Download</a><a href="https://violetumleditor.github.io/product/" style="color: #BEB8D3">Launch online</a></nav>
-<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/docs/" style="color: #BEB8D3">User guide</a><a href="/guides/" style="color: #BEB8D3">UML guides</a><a href="/docs/online.html" style="color: #BEB8D3">Getting started</a><a href="/docs/files.html" style="color: #BEB8D3">Files &amp; storage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Developer guide</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/docs/" style="color: #BEB8D3">User guide</a><a href="/ai-skill.html" style="color: #BEB8D3">AI Skill</a><a href="/docs/online.html" style="color: #BEB8D3">Getting started</a><a href="/docs/files.html" style="color: #BEB8D3">Files &amp; storage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Developer guide</a></nav>
 <nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNITY</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — source code</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — website</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Historical website</a></nav>
 </div>
 <div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">

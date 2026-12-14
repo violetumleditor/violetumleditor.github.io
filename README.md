@@ -10,7 +10,7 @@ Live at <https://violetumleditor.github.io> — the online editor itself is at <
 |---|---|
 | `index.html`, `fr/index.html` | Product page (EN / FR) |
 | `docs/`, `fr/docs/` | User guide (EN / FR) |
-| `guides/`, `fr/guides/` | UML guides: in-depth articles on UML and BPMN (EN / FR) |
+| `ai-skill.html`, `fr/skill-ia.html` | The Violet skill for AI assistants, with the link to its download page (`/product/get-skill.html`) (EN / FR) |
 | `about.html`, `privacy.html`, `fr/a-propos.html`, `fr/confidentialite.html` | About / contact and privacy pages (EN / FR) |
 | `assets/css`, `assets/js` | Styles and the small script (mobile menu, window scaling, ad slots, cookie choices link) |
 | `assets/img`, `assets/video` | Logo, screenshots of Violet, demo recording |
@@ -22,7 +22,7 @@ Plain static HTML, no build step: GitHub Pages serves the files as they are (`.n
 
 ## Search engines
 
-Every content page has a canonical URL, `hreflang` links to its other language and structured data (JSON-LD). Pages that are not content carry `<meta name="robots" content="noindex">`: the 404 page here, and the online editor in the [product](https://github.com/violetumleditor/product) repository. `robots.txt` blocks nothing, so that search engines can read those tags.
+Every content page has a canonical URL, `hreflang` links to its other language and structured data (JSON-LD). Pages that are not content carry `<meta name="robots" content="noindex">`: the 404, about / contact and privacy pages here (`noindex, follow`), and the online editor in the [product](https://github.com/violetumleditor/product) repository. `robots.txt` blocks nothing, so that search engines can read those tags.
 
 After adding, removing or changing pages, regenerate the sitemaps (it lists every page with a self-referencing canonical and no `noindex`):
 
