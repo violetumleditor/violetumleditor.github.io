@@ -29,6 +29,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/activity-diagram.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/docs/blank-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/blank-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/blank-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/blank-diagram.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/docs/bpmn-diagram.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/bpmn-diagram.html"/>
@@ -36,11 +43,39 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/bpmn-diagram.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/docs/building-plan.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/building-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/building-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/building-plan.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/docs/class-diagram.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/class-diagram.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/class-diagram.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/class-diagram.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/docs/database-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/database-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/database-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/database-diagram.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/docs/electrical-schematic.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/electrical-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/electrical-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/electrical-schematic.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/docs/electronic-schematic.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/electronic-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/electronic-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/electronic-schematic.html"/>
   </url>
   <url>
     <loc>https://violetumleditor.github.io/docs/elements.html</loc>
@@ -64,6 +99,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/files.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/docs/flowchart.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/flowchart.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/flowchart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/flowchart.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/docs/install.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/install.html"/>
@@ -85,6 +127,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/links.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/docs/mockup-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/mockup-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/mockup-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/mockup-diagram.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/docs/network-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/network-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/network-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/network-diagram.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/docs/object-diagram.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/object-diagram.html"/>
@@ -97,6 +153,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/online.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/online.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/online.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/docs/org-chart.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/org-chart.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/org-chart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/org-chart.html"/>
   </url>
   <url>
     <loc>https://violetumleditor.github.io/docs/print-export.html</loc>
@@ -162,6 +225,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/activity-diagram.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/fr/docs/blank-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/blank-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/blank-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/blank-diagram.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/fr/docs/bpmn-diagram.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/bpmn-diagram.html"/>
@@ -169,11 +239,39 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/bpmn-diagram.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/fr/docs/building-plan.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/building-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/building-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/building-plan.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/fr/docs/class-diagram.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/class-diagram.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/class-diagram.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/class-diagram.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/fr/docs/database-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/database-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/database-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/database-diagram.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/fr/docs/electrical-schematic.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/electrical-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/electrical-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/electrical-schematic.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/fr/docs/electronic-schematic.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/electronic-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/electronic-schematic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/electronic-schematic.html"/>
   </url>
   <url>
     <loc>https://violetumleditor.github.io/fr/docs/elements.html</loc>
@@ -197,6 +295,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/files.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/fr/docs/flowchart.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/flowchart.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/flowchart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/flowchart.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/fr/docs/install.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/install.html"/>
@@ -218,6 +323,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/links.html"/>
   </url>
   <url>
+    <loc>https://violetumleditor.github.io/fr/docs/mockup-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/mockup-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/mockup-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/mockup-diagram.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/fr/docs/network-diagram.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/network-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/network-diagram.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/network-diagram.html"/>
+  </url>
+  <url>
     <loc>https://violetumleditor.github.io/fr/docs/object-diagram.html</loc>
     <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/object-diagram.html"/>
@@ -230,6 +349,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/online.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/online.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/online.html"/>
+  </url>
+  <url>
+    <loc>https://violetumleditor.github.io/fr/docs/org-chart.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/org-chart.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/org-chart.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/org-chart.html"/>
   </url>
   <url>
     <loc>https://violetumleditor.github.io/fr/docs/print-export.html</loc>
