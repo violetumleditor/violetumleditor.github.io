@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base de données (ERD) — Documentation Violet</title>
+<meta name="description" content="Dessiner des schémas de base de données (ERD) dans Violet : tables, colonnes typées, clés primaires et étrangères, relations en patte d’oie reliées colonne à colonne, avec un exemple.">
+<link rel="canonical" href="https://violetumleditor.github.io/fr/docs/database-diagram.html">
+<link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/database-diagram.html">
+<link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/database-diagram.html">
+<link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/database-diagram.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Base de données (ERD) — Documentation Violet">
+<meta property="og:description" content="Dessiner des schémas de base de données (ERD) dans Violet : tables, colonnes typées, clés primaires et étrangères, relations en patte d’oie reliées colonne à colonne, avec un exemple.">
+<meta property="og:url" content="https://violetumleditor.github.io/fr/docs/database-diagram.html">
+<meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6C4EBE">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/docs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://violetumleditor.github.io/fr/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://violetumleditor.github.io/fr/docs/"},{"@type":"ListItem","position":3,"name":"Base de données (ERD)","item":"https://violetumleditor.github.io/fr/docs/database-diagram.html"}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="page">
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 5; border-bottom: 1px solid #ECE8F4; background: #FBFAFD">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; gap: 32px">
+<a href="/fr/" class="brandlink" style="display: flex; align-items: center; gap: 10px; color: #1A1530; flex-shrink: 0">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+<span class="brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; white-space: nowrap">Violet <span style="font-weight: 500">UML Editor</span></span>
+</a>
+<div class="nl" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; flex-grow: 1">
+<a class="navlink" href="/fr/#diagrams">Diagrammes</a>
+<a class="navlink" href="/fr/#features">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" aria-current="page" style="color:#6C4EBE;font-weight:600">Documentation</a>
+<a class="navlink" href="/fr/skill-ia.html">Skill IA</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+GitHub</a>
+</div>
+<span class="sp" style="flex-grow: 1; display: none"></span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div role="group" aria-label="Langue" style="display: flex; padding: 3px; border-radius: 10px; background: #EFEBF8">
+<a href="/docs/database-diagram.html" hreflang="en" lang="en" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: transparent; color: #5B5671; box-shadow: none">EN</a><a href="#" hreflang="fr" lang="fr" aria-current="true" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: #FFFFFF; color: #1A1530; box-shadow: 0 1px 2px rgba(40,20,90,.18)">FR</a>
+</div>
+<a class="cta2" href="https://violetumleditor.github.io/product/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px; background: #FFFFFF; white-space: nowrap">Lancer en ligne</a>
+<a class="cta1" href="https://sourceforge.net/projects/violet/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px; white-space: nowrap">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+Télécharger</a>
+<button type="button" class="burger" id="burger" aria-controls="mmenu" aria-expanded="false" aria-label="Ouvrir le menu" style="display: none; width: 44px; height: 44px; border: 1px solid #D9D3EA; border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; color: #1A1530">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</nav>
+<div id="mmenu" hidden class="mmenu" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-bottom: 1px solid #ECE8F4; box-shadow: 0 24px 40px -24px rgba(40,20,90,.3); padding: 12px 24px 24px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
+<a class="navlink" href="/fr/#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrammes</a>
+<a class="navlink" href="/fr/#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
+<a class="navlink" href="/fr/skill-ia.html" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Skill IA</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — code source</a>
+<a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — site web</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+<a href="https://violetumleditor.github.io/product/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px">Lancer en ligne</a>
+<a href="https://sourceforge.net/projects/violet/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px">Télécharger</a>
+</div>
+</div>
+</header>
+
+<div class="docs-wrap">
+<button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu de la documentation — Base de données (ERD)</span>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+<div class="docs">
+<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li><li><a href="/fr/docs/bpmn-diagram.html">Diagramme de processus BPMN</a></li></ul></div><div class="sgroup"><p class="sgtitle">Autres diagrammes</p><ul><li><a href="/fr/docs/database-diagram.html" aria-current="page">Base de données (ERD)</a></li><li><a href="/fr/docs/network-diagram.html">Architecture IT &amp; réseau</a></li><li><a href="/fr/docs/mockup-diagram.html">Maquette d’interface (wireframe)</a></li><li><a href="/fr/docs/flowchart.html">Logigramme</a></li><li><a href="/fr/docs/org-chart.html">Organigramme</a></li><li><a href="/fr/docs/building-plan.html">Plan de bâtiment</a></li><li><a href="/fr/docs/electrical-schematic.html">Schéma électrique</a></li><li><a href="/fr/docs/electronic-schematic.html">Schéma électronique</a></li><li><a href="/fr/docs/blank-diagram.html">Diagramme vierge</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<main id="main" class="dmain">
+<article class="article">
+<p class="crumb"><a href="/fr/docs/">Documentation</a> <span aria-hidden="true">/</span> Diagrammes</p>
+<h1>Base de données (ERD)</h1>
+<p class="lead">Concevoir les tables d’une base de données, leurs colonnes et leurs clés, et les relations qui les unissent.</p>
+<div class="callout"><strong>Preview</strong> Ce type de diagramme est récent&nbsp;: il porte la mention <em>Preview</em> dans <em>Fichier › Nouveau</em> le temps d’être peaufiné. Vos fichiers continueront de s’ouvrir dans les versions suivantes.</div>
+<h2 id="purpose">À quoi sert un schéma de base de données&nbsp;?</h2>
+<p>Un diagramme entité-relation (ERD) montre la structure d’une base de données relationnelle&nbsp;: ses tables, les colonnes de chaque table et la façon dont les tables se référencent. C’est le plan que l’on dessine avant d’écrire le SQL, et la carte que l’on donne à un nouveau développeur pour comprendre un schéma existant.</p><p>Violet utilise la notation <strong>en patte d’oie</strong> (crow’s foot), la plus répandue&nbsp;: le côté «&nbsp;plusieurs&nbsp;» d’une relation se termine par un pied à trois branches.</p>
+<h2 id="create">Créer le diagramme</h2>
+<p>Créez-en un avec <em>Fichier › Nouveau › Logiciel &amp; IT › Base de données (ERD)</em>. Comme tout diagramme Violet, il est enregistré dans un fichier <code>.violet.html</code>.</p>
+<h2 id="tools">Les outils</h2>
+<table><thead><tr><th>Outil</th><th>À quoi il sert</th></tr></thead><tbody>
+<tr><td><em>Table</em></td><td>une table, avec son nom en en-tête et une ligne par colonne</td></tr>
+<tr><td><em>Un à plusieurs</em></td><td>une relation où une ligne de la première table est liée à plusieurs lignes de la seconde (un client et ses commandes)</td></tr>
+<tr><td><em>Un à un</em></td><td>une relation où chaque ligne correspond au plus à une ligne de l’autre table</td></tr>
+<tr><td><em>Plusieurs à plusieurs</em></td><td>une relation passant par une table de jointure, que Violet crée pour vous</td></tr>
+</tbody></table><p>Chaque diagramme propose aussi les <a href="/fr/docs/elements.html">outils communs</a> en haut du panneau&nbsp;: texte libre, note, image, zone de regroupement, marqueur, ligne, les formes de base (rectangle, polygone, cercle, flèche) et les cinq liens génériques (trait, flèche, double, pointillés, courbé).</p>
+<h2 id="columns">Colonnes et clés</h2>
+<p>Sélectionnez une table et cliquez sur son bouton crayon&nbsp;: ses colonnes se modifient dans un tableau. Pour chaque colonne, donnez un nom et un type (une liste modifiable propose les types SQL usuels, comme <code>INTEGER</code>, <code>VARCHAR(100)</code>, <code>DATE</code>), puis cochez <em>PK</em> (clé primaire), <em>FK</em> (clé étrangère), <em>Non nul</em> ou <em>Unique</em>. Les boutons du dessous ajoutent, suppriment et réordonnent les colonnes.</p><p>Sur le diagramme, une clé pleine marque une clé primaire et une clé creuse une clé étrangère&nbsp;; les colonnes clés sont en gras, au-dessus d’un trait qui les sépare des autres.</p>
+<h2 id="example">Exemple pas à pas&nbsp;: clients et commandes</h2>
+<ol>
+<li>Ajoutez une <em>Table</em> et tapez <code>customer</code>. Dans ses propriétés, ajoutez les colonnes <code>id</code> (<code>INTEGER</code>, PK), <code>name</code> et <code>email</code> (<code>VARCHAR</code>).</li>
+<li>Ajoutez une seconde table <code>order</code> avec <code>id</code> (PK), <code>created</code> (<code>DATE</code>) et <code>total</code> (<code>DECIMAL</code>).</li>
+<li>Prenez <em>Un à plusieurs</em> et glissez de la ligne <code>id</code> de <code>customer</code> vers la table <code>order</code>.</li>
+<li>Violet ajoute de lui-même la clé étrangère <code>customer_id</code> à <code>order</code>, et la relation relie les deux colonnes.</li>
+</ol>
+<div class="diagram"><svg viewBox="0 0 320 190" role="img" aria-labelledby="fig-erd" xmlns="http://www.w3.org/2000/svg" style="min-width:0;max-width:560px;margin:0 auto">
+<title id="fig-erd">Schéma de base de données : une table client reliée à une table commande par une relation un-à-plusieurs</title>
+<g font-family="Inter, system-ui, sans-serif" font-size="10" fill="#1A1530">
+<g><rect x="16" y="30" width="122" height="82" rx="3" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><rect x="16.6" y="30.6" width="120.8" height="21" fill="#EEE8FC"/><line x1="16" y1="52" x2="138" y2="52" stroke="#1A1530"/><text x="77" y="45" text-anchor="middle" font-weight="700">customer</text>
+<text x="24" y="67" fill="#6D28D9" font-size="8" font-weight="700">PK</text><text x="42" y="67">id</text><text x="130" y="67" text-anchor="end" fill="#5B5671" font-size="8.5">INTEGER</text>
+<text x="42" y="85">name</text><text x="130" y="85" text-anchor="end" fill="#5B5671" font-size="8.5">VARCHAR</text>
+<text x="42" y="103">email</text><text x="130" y="103" text-anchor="end" fill="#5B5671" font-size="8.5">VARCHAR</text></g>
+<g><rect x="184" y="56" width="122" height="100" rx="3" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><rect x="184.6" y="56.6" width="120.8" height="21" fill="#EEE8FC"/><line x1="184" y1="78" x2="306" y2="78" stroke="#1A1530"/><text x="245" y="71" text-anchor="middle" font-weight="700">order</text>
+<text x="192" y="93" fill="#6D28D9" font-size="8" font-weight="700">PK</text><text x="210" y="93">id</text><text x="298" y="93" text-anchor="end" fill="#5B5671" font-size="8.5">INTEGER</text>
+<text x="192" y="111" fill="#6D28D9" font-size="8" font-weight="700">FK</text><text x="210" y="111">customer_id</text>
+<text x="210" y="129">created</text><text x="298" y="129" text-anchor="end" fill="#5B5671" font-size="8.5">DATE</text>
+<text x="210" y="147">total</text><text x="298" y="147" text-anchor="end" fill="#5B5671" font-size="8.5">DECIMAL</text></g>
+<path pathLength="100" d="M138 63 H161 V107 H184" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g fill="none" stroke="#1A1530" stroke-width="1.2"><path d="M144 57 V69 M148 57 V69"/><path d="M172 101 V113 M174 107 L184 101 M174 107 L184 113 M174 107 H184"/></g>
+<rect x="185" y="98" width="120" height="18" fill="#6D28D9" fill-opacity=".12" stroke="#6D28D9" stroke-width="1.4"/>
+</g></svg></div>
+<p class="figcap">Un client passe plusieurs commandes&nbsp;: la relation va de la clé de <code>customer</code> à la clé étrangère de <code>order</code>.</p>
+<h2 id="relationships">Des relations de colonne à colonne</h2>
+<p>Lâchez une relation sur une ligne et elle s’attache à cette colonne, du côté tourné vers l’autre table. Tracer une relation complète le modèle&nbsp;: la table côté «&nbsp;plusieurs&nbsp;» reçoit une clé étrangère vers la clé de l’autre (sa clé est créée si elle n’en a pas). Une relation <em>Plusieurs à plusieurs</em> crée une table de jointure nommée d’après les deux tables, dont la clé est faite de deux clés étrangères, et se remplace par deux relations un-à-plusieurs. Une seule annulation défait le tout.</p><p>Les extrémités d’une relation disent combien de lignes participent&nbsp;: sélectionnez-la et choisissez, pour chaque extrémité, <em>Exactement un</em>, <em>Zéro ou un</em>, <em>Un ou plusieurs</em> ou <em>Zéro ou plusieurs</em>. Choisissez un trait pointillé pour une relation non identifiante.</p>
+<h2 id="tips">Conseils</h2>
+<ul>
+<li>Nommez les tables au singulier ou au pluriel, mais toujours de la même façon.</li>
+<li>Placez la clé primaire en premier&nbsp;; Violet dessine de toute façon les clés au-dessus des autres colonnes.</li>
+<li>Les adeptes de Merise peuvent taper des cardinalités comme <code>0,n</code> dans les textes d’extrémité d’une relation.</li>
+<li>Pour les classes d’un programme plutôt que les tables d’une base, utilisez le <a href="/fr/docs/class-diagram.html">diagramme de classes</a>.</li>
+</ul>
+
+<nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/bpmn-diagram.html"><span>← Précédent</span><strong>Diagramme de processus BPMN</strong></a><a class="pn next" href="/fr/docs/network-diagram.html"><span>Suivant →</span><strong>Architecture IT &amp; réseau</strong></a></nav>
+<p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/docs/database-diagram.html">Modifier cette page sur GitHub</a></p>
+</article>
+<div class="tocside"><nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#purpose">À quoi sert un schéma de base de données&nbsp;?</a></li><li><a href="#create">Créer le diagramme</a></li><li><a href="#tools">Les outils</a></li><li><a href="#columns">Colonnes et clés</a></li><li><a href="#example">Exemple pas à pas&nbsp;: clients et commandes</a></li><li><a href="#relationships">Des relations de colonne à colonne</a></li><li><a href="#tips">Conseils</a></li></ul></nav><aside class="adslot adtoc" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span></div><div class="adw"><ins class="adsbygoogle" style="display:inline-block;width:200px;height:200px" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside></div>
+</main>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer style="background: #0F0C1F; color: #BEB8D3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
+</div>
+<nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product/" style="color: #BEB8D3">Lancer en ligne</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/skill-ia.html" style="color: #BEB8D3">Skill IA</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
+</div>
+<div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
+<span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

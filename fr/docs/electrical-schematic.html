@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schéma électrique — Documentation Violet</title>
+<meta name="description" content="Dessiner des schémas électriques dans Violet avec les symboles IEC : compteur, disjoncteurs, interrupteurs différentiels, prises, interrupteurs, points lumineux et radiateurs, câblés de broche à broche.">
+<link rel="canonical" href="https://violetumleditor.github.io/fr/docs/electrical-schematic.html">
+<link rel="alternate" hreflang="en" href="https://violetumleditor.github.io/docs/electrical-schematic.html">
+<link rel="alternate" hreflang="fr" href="https://violetumleditor.github.io/fr/docs/electrical-schematic.html">
+<link rel="alternate" hreflang="x-default" href="https://violetumleditor.github.io/docs/electrical-schematic.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Schéma électrique — Documentation Violet">
+<meta property="og:description" content="Dessiner des schémas électriques dans Violet avec les symboles IEC : compteur, disjoncteurs, interrupteurs différentiels, prises, interrupteurs, points lumineux et radiateurs, câblés de broche à broche.">
+<meta property="og:url" content="https://violetumleditor.github.io/fr/docs/electrical-schematic.html">
+<meta property="og:image" content="https://violetumleditor.github.io/assets/img/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6C4EBE">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/docs.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://violetumleditor.github.io/fr/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://violetumleditor.github.io/fr/docs/"},{"@type":"ListItem","position":3,"name":"Schéma électrique","item":"https://violetumleditor.github.io/fr/docs/electrical-schematic.html"}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7451706255072226" crossorigin="anonymous"></script>
+<script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="page">
+<!-- ============ NAV ============ -->
+<header style="position: relative; z-index: 5; border-bottom: 1px solid #ECE8F4; background: #FBFAFD">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 0 24px; height: 72px; display: flex; align-items: center; gap: 32px">
+<a href="/fr/" class="brandlink" style="display: flex; align-items: center; gap: 10px; color: #1A1530; flex-shrink: 0">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+<span class="brand" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; white-space: nowrap">Violet <span style="font-weight: 500">UML Editor</span></span>
+</a>
+<div class="nl" style="display: flex; align-items: center; gap: 26px; font-size: 15px; font-weight: 500; flex-grow: 1">
+<a class="navlink" href="/fr/#diagrams">Diagrammes</a>
+<a class="navlink" href="/fr/#features">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" aria-current="page" style="color:#6C4EBE;font-weight:600">Documentation</a>
+<a class="navlink" href="/fr/skill-ia.html">Skill IA</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="display: flex; align-items: center; gap: 6px">
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+GitHub</a>
+</div>
+<span class="sp" style="flex-grow: 1; display: none"></span>
+<div style="display: flex; align-items: center; gap: 10px">
+<div role="group" aria-label="Langue" style="display: flex; padding: 3px; border-radius: 10px; background: #EFEBF8">
+<a href="/docs/electrical-schematic.html" hreflang="en" lang="en" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: transparent; color: #5B5671; box-shadow: none">EN</a><a href="#" hreflang="fr" lang="fr" aria-current="true" style="height: 32px; min-width: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 7px; font: 600 13px Inter, sans-serif; background: #FFFFFF; color: #1A1530; box-shadow: 0 1px 2px rgba(40,20,90,.18)">FR</a>
+</div>
+<a class="cta2" href="https://violetumleditor.github.io/product/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px; background: #FFFFFF; white-space: nowrap">Lancer en ligne</a>
+<a class="cta1" href="https://sourceforge.net/projects/violet/" style="height: 44px; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px; white-space: nowrap">
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+Télécharger</a>
+<button type="button" class="burger" id="burger" aria-controls="mmenu" aria-expanded="false" aria-label="Ouvrir le menu" style="display: none; width: 44px; height: 44px; border: 1px solid #D9D3EA; border-radius: 10px; background: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; color: #1A1530">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</nav>
+<div id="mmenu" hidden class="mmenu" style="position: absolute; left: 0; right: 0; top: 72px; background: #FFFFFF; border-bottom: 1px solid #ECE8F4; box-shadow: 0 24px 40px -24px rgba(40,20,90,.3); padding: 12px 24px 24px; display: flex; flex-direction: column; gap: 4px; font-size: 17px; font-weight: 500">
+<a class="navlink" href="/fr/#diagrams" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Diagrammes</a>
+<a class="navlink" href="/fr/#features" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Fonctionnalités</a>
+<a class="navlink" href="/fr/docs/" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Documentation</a>
+<a class="navlink" href="/fr/skill-ia.html" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">Skill IA</a>
+<a class="navlink" href="https://github.com/violetumleditor/product" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — code source</a>
+<a class="navlink" href="https://github.com/violetumleditor/violetumleditor.github.io" style="padding: 12px 0; border-bottom: 1px solid #F0EDF6">GitHub — site web</a>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+<a href="https://violetumleditor.github.io/product/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid #D9D3EA; color: #1A1530; font-weight: 600; font-size: 15px">Lancer en ligne</a>
+<a href="https://sourceforge.net/projects/violet/" style="height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 10px; background: #1A1530; color: #FFFFFF; font-weight: 600; font-size: 15px">Télécharger</a>
+</div>
+</div>
+</header>
+
+<div class="docs-wrap">
+<button type="button" class="docbtn" id="docbtn" aria-controls="dside" aria-expanded="false"><span>Menu de la documentation — Schéma électrique</span>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+<div class="docs">
+<nav class="dside" id="dside" aria-label="Menu de la documentation"><div class="sgroup"><p class="sgtitle">Prise en main</p><ul><li><a href="/fr/docs/index.html">Introduction</a></li><li><a href="/fr/docs/online.html">Utiliser Violet en ligne</a></li><li><a href="/fr/docs/install.html">Installer sur votre ordinateur</a></li></ul></div><div class="sgroup"><p class="sgtitle">Utiliser Violet</p><ul><li><a href="/fr/docs/interface.html">L’interface</a></li><li><a href="/fr/docs/elements.html">Ajouter des éléments</a></li><li><a href="/fr/docs/links.html">Relier des éléments</a></li><li><a href="/fr/docs/properties.html">Modifier les propriétés</a></li><li><a href="/fr/docs/files.html">Fichiers et stockage</a></li><li><a href="/fr/docs/print-export.html">Impression et export</a></li></ul></div><div class="sgroup"><p class="sgtitle">Diagrammes</p><ul><li><a href="/fr/docs/class-diagram.html">Diagramme de classes</a></li><li><a href="/fr/docs/sequence-diagram.html">Diagramme de séquence</a></li><li><a href="/fr/docs/activity-diagram.html">Diagramme d’activité</a></li><li><a href="/fr/docs/state-diagram.html">Diagramme d’états</a></li><li><a href="/fr/docs/object-diagram.html">Diagramme d’objets</a></li><li><a href="/fr/docs/use-case-diagram.html">Diagramme de cas d’utilisation</a></li><li><a href="/fr/docs/bpmn-diagram.html">Diagramme de processus BPMN</a></li></ul></div><div class="sgroup"><p class="sgtitle">Autres diagrammes</p><ul><li><a href="/fr/docs/database-diagram.html">Base de données (ERD)</a></li><li><a href="/fr/docs/network-diagram.html">Architecture IT &amp; réseau</a></li><li><a href="/fr/docs/mockup-diagram.html">Maquette d’interface (wireframe)</a></li><li><a href="/fr/docs/flowchart.html">Logigramme</a></li><li><a href="/fr/docs/org-chart.html">Organigramme</a></li><li><a href="/fr/docs/building-plan.html">Plan de bâtiment</a></li><li><a href="/fr/docs/electrical-schematic.html" aria-current="page">Schéma électrique</a></li><li><a href="/fr/docs/electronic-schematic.html">Schéma électronique</a></li><li><a href="/fr/docs/blank-diagram.html">Diagramme vierge</a></li></ul></div><div class="sgroup"><p class="sgtitle">Aide</p><ul><li><a href="/fr/docs/shortcuts.html">Raccourcis clavier</a></li><li><a href="/fr/docs/faq.html">FAQ</a></li></ul></div></nav>
+<main id="main" class="dmain">
+<article class="article">
+<p class="crumb"><a href="/fr/docs/">Documentation</a> <span aria-hidden="true">/</span> Diagrammes</p>
+<h1>Schéma électrique</h1>
+<p class="lead">Dessiner l’installation électrique d’un bâtiment&nbsp;: le tableau et les circuits qu’il alimente.</p>
+<div class="callout"><strong>Preview</strong> Ce type de diagramme est récent&nbsp;: il porte la mention <em>Preview</em> dans <em>Fichier › Nouveau</em> le temps d’être peaufiné. Vos fichiers continueront de s’ouvrir dans les versions suivantes.</div>
+<h2 id="purpose">À quoi sert un schéma électrique&nbsp;?</h2>
+<p>Un schéma électrique décrit une installation avec des symboles normalisés (IEC)&nbsp;: ce qui protège chaque circuit et ce que chaque circuit alimente. Électriciens, enseignants et élèves s’en servent pour concevoir, vérifier ou expliquer une installation. Violet permet les deux formes usuelles&nbsp;: le <strong>schéma unifilaire</strong> du tableau, et le <strong>plan d’installation</strong>, où les symboles sont placés dans les pièces.</p>
+<h2 id="create">Créer le diagramme</h2>
+<p>Créez-en un avec <em>Fichier › Nouveau › Plans &amp; Ingénierie › Schéma électrique</em>. Comme tout diagramme Violet, il est enregistré dans un fichier <code>.violet.html</code>.</p>
+<h2 id="tools">Les outils</h2>
+<table><thead><tr><th>Section</th><th>Formes</th></tr></thead><tbody>
+<tr><td>Installation électrique</td><td>disjoncteur, interrupteur différentiel, sectionneur, bobine de relais, compteur, transformateur, terre, tableau électrique, prise de courant, prise avec terre, interrupteur, va-et-vient, point lumineux, radiateur</td></tr>
+</tbody></table><p>Chaque diagramme propose aussi les <a href="/fr/docs/elements.html">outils communs</a> en haut du panneau&nbsp;: texte libre, note, image, zone de regroupement, marqueur, ligne, les formes de base (rectangle, polygone, cercle, flèche) et les cinq liens génériques (trait, flèche, double, pointillés, courbé).</p><p>Chaque symbole a deux textes&nbsp;: son repère (<code>Q1</code>) et son calibre (<code>16 A</code>), dessinés à côté de lui.</p>
+<h2 id="example">Exemple pas à pas&nbsp;: un tableau électrique</h2>
+<ol>
+<li>Ajoutez un <em>Compteur</em>, puis un <em>Interrupteur différentiel</em> nommé <code>30 mA</code>.</li>
+<li>Ajoutez trois <em>Disjoncteur</em>s l’un sous l’autre, nommés <code>Q1</code>, <code>Q2</code>, <code>Q3</code> avec leur calibre.</li>
+<li>Câblez le compteur à l’interrupteur différentiel, puis celui-ci à chaque disjoncteur, en glissant de broche à broche.</li>
+<li>Après chaque disjoncteur, ajoutez ce qu’il alimente&nbsp;: <em>Prise de courant</em>, <em>Point lumineux</em>, <em>Radiateur</em>, câblés de la même façon. Ajoutez la <em>Terre</em>.</li>
+</ol>
+<div class="diagram"><svg viewBox="0 0 320 190" role="img" aria-labelledby="fig-electrical" xmlns="http://www.w3.org/2000/svg" style="min-width:0;max-width:560px;margin:0 auto">
+<title id="fig-electrical">Schéma électrique : un compteur, un interrupteur différentiel et trois disjoncteurs alimentant prises, éclairage et radiateur</title>
+<g font-family="Inter, system-ui, sans-serif" font-size="10" fill="#1A1530">
+<g><rect x="10" y="78" width="44" height="30" rx="2" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><text x="32" y="97" text-anchor="middle" font-weight="600">kWh</text><text x="32" y="72" text-anchor="middle" font-size="9" fill="#5B5671">Compteur</text>
+<path d="M32 108 V128 M22 128 H42 M25 133 H39 M28 138 H36" fill="none" stroke="#1A1530" stroke-width="1.2"/></g>
+<path pathLength="100" d="M54 93 H78" fill="none" stroke="#1A1530" stroke-width="1.2"/>
+<g><path d="M78 93 H88 L106 84 M106 93 H124" fill="none" stroke="#1A1530" stroke-width="1.2"/><ellipse cx="97" cy="93" rx="15" ry="17" fill="none" stroke="#8A85A0" stroke-dasharray="3 2"/><text x="97" y="124" text-anchor="middle" font-size="9">RCD 30 mA</text></g>
+<path pathLength="100" d="M124 93 H150 M150 40 V152" fill="none" stroke="#1A1530" stroke-width="2.4"/>
+<g><path d="M150 44 H170 M170 44 L190 35 M190 44 H226" fill="none" stroke="#1A1530" stroke-width="1.2"/><path d="M167 41 l6 6 M173 41 l-6 6" stroke="#1A1530" stroke-width="1.2"/><text x="180" y="31" text-anchor="middle" font-size="9">Q1 · 16 A</text><path d="M226 44 H236 M236 35 A9 9 0 0 1 236 53" fill="none" stroke="#1A1530" stroke-width="1.2"/><text x="268" y="48" font-size="9.5">Prises</text></g>
+<g><path d="M150 96 H170 M170 96 L190 87 M190 96 H226" fill="none" stroke="#1A1530" stroke-width="1.2"/><path d="M167 93 l6 6 M173 93 l-6 6" stroke="#1A1530" stroke-width="1.2"/><text x="180" y="83" text-anchor="middle" font-size="9">Q2 · 10 A</text><circle cx="244" cy="96" r="9" fill="#fff" stroke="#1A1530" stroke-width="1.2"/><path d="M237.6 89.6 L250.4 102.4 M250.4 89.6 L237.6 102.4" stroke="#1A1530" stroke-width="1.1"/><path d="M226 96 H235" stroke="#1A1530" stroke-width="1.2"/><text x="268" y="100" font-size="9.5">Éclairage</text></g>
+<g><path d="M150 148 H170 M170 148 L190 139 M190 148 H226" fill="none" stroke="#1A1530" stroke-width="1.2"/><path d="M167 145 l6 6 M173 145 l-6 6" stroke="#1A1530" stroke-width="1.2"/><text x="180" y="135" text-anchor="middle" font-size="9">Q3 · 20 A</text><rect x="232" y="140" width="26" height="16" fill="#EEE8FC" stroke="#6D28D9" stroke-width="1.4"/><path d="M238 140 V156 M245 140 V156 M252 140 V156" stroke="#6D28D9"/><path d="M226 148 H232" stroke="#1A1530" stroke-width="1.2"/><text x="268" y="152" font-size="9.5">Radiateur</text></g>
+</g></svg></div>
+<p class="figcap">Un schéma unifilaire&nbsp;: le compteur, un interrupteur différentiel 30 mA et trois disjoncteurs pour les prises, l’éclairage et un radiateur.</p>
+<h2 id="wires">Broches et fils</h2>
+<p>Les composants ont des <strong>broches</strong>, au bout de leurs pattes. Les fils ne s’attachent que là et gardent leur broche quoi que vous déplaciez&nbsp;:</p>
+<ul>
+<li>Avec l’outil de sélection, survolez un composant&nbsp;: ses broches apparaissent en petits anneaux. <strong>Glissez depuis une broche</strong> vers un autre composant pour tirer un fil, de broche à broche.</li>
+<li>Avec un outil de lien, la broche sous la souris est mise en valeur&nbsp;; lâchez le lien dessus pour la choisir. Ailleurs sur le composant, Violet prend la broche libre tournée vers l’autre extrémité.</li>
+<li>Pour changer la broche d’un fil, sélectionnez le fil et faites glisser le losange de son extrémité sur une autre broche.</li>
+<li>Les fils automatiques quittent chaque broche dans l’axe de sa patte, puis vont à l’horizontale et à la verticale. Faites glisser un segment pour tracer un fil vous-même.</li>
+<li>Pour une dérivation en T, posez un point de <em>Jonction</em> et tirez chaque fil jusqu’à lui.</li>
+</ul>
+<h2 id="shapes">Travailler avec les formes</h2>
+<ul>
+<li><strong>Nom</strong>&nbsp;: une forme posée depuis le panneau affiche le nom de son outil. Sélectionnez-la et tapez pour le remplacer, ou double-cliquez sur le texte pour le modifier sur place. Certaines formes ont plusieurs textes (une carte a un nom, une fonction et un service)&nbsp;: le bouton crayon les ouvre tous.</li>
+<li><strong>Déplacer un texte</strong>&nbsp;: le texte d’une icône, dessiné en dessous, se fait glisser où vous voulez&nbsp;; relâchez-le près de sa place pour l’y remettre.</li>
+<li><strong>Redimensionner et tourner</strong>&nbsp;: tirez un coin ou le milieu d’un côté pour redimensionner&nbsp;; la petite flèche circulaire au-dessus d’une forme sélectionnée la fait tourner par pas de 15° (Maj pour un angle quelconque).</li>
+<li><strong>Couleurs et épaisseur</strong>&nbsp;: utilisez la carte <em>Style</em> en bas du panneau, comme pour tout élément.</li>
+</ul>
+<h2 id="tips">Conseils</h2>
+<ul>
+<li>Pour un plan d’installation, dessinez les pièces avec des zones de regroupement (ou sur un plan de bâtiment collé) et placez-y les symboles.</li>
+<li>Prenez un trait en tirets pour un câble passant sous gaine.</li>
+<li>Les symboles sont dessinés dans le gris foncé des liens, pour que fils et symboles s’accordent&nbsp;; changez leur couleur avec la carte <em>Style</em> au besoin.</li>
+</ul>
+
+<nav class="pager" aria-label="Précédent / Suivant"><a class="pn prev" href="/fr/docs/building-plan.html"><span>← Précédent</span><strong>Plan de bâtiment</strong></a><a class="pn next" href="/fr/docs/electronic-schematic.html"><span>Suivant →</span><strong>Schéma électronique</strong></a></nav>
+<p class="editgh"><a href="https://github.com/violetumleditor/violetumleditor.github.io/edit/master/fr/docs/electrical-schematic.html">Modifier cette page sur GitHub</a></p>
+</article>
+<div class="tocside"><nav class="toc" aria-label="Sur cette page"><p class="sgtitle">Sur cette page</p><ul><li><a href="#purpose">À quoi sert un schéma électrique&nbsp;?</a></li><li><a href="#create">Créer le diagramme</a></li><li><a href="#tools">Les outils</a></li><li><a href="#example">Exemple pas à pas&nbsp;: un tableau électrique</a></li><li><a href="#wires">Broches et fils</a></li><li><a href="#shapes">Travailler avec les formes</a></li><li><a href="#tips">Conseils</a></li></ul></nav><aside class="adslot adtoc" aria-label="Publicité"><div class="adlbl"><span class="adtag">PUBLICITÉ</span></div><div class="adw"><ins class="adsbygoogle" style="display:inline-block;width:200px;height:200px" data-ad-client="ca-pub-7451706255072226" data-ad-slot="3093485580"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div></aside></div>
+</main>
+</div>
+</div>
+<!-- ============ FOOTER ============ -->
+<footer style="background: #0F0C1F; color: #BEB8D3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="flex-shrink: 0; display: block"><rect width="24" height="24" rx="5.6" fill="#6C4EBE"/><g fill="#FFFFFF" transform="translate(12 12.3) scale(.6)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; color: #FFFFFF">Violet</span></div>
+<p style="margin: 0; font-size: 14.5px; line-height: 1.6; max-width: 320px">Un éditeur de diagrammes libre, gratuit et léger, pour les étudiants, les enseignants et tous les professionnels.</p>
+</div>
+<nav aria-label="Product" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">PRODUIT</strong><a href="/fr/#diagrams" style="color: #BEB8D3">Diagrammes</a><a href="/fr/#features" style="color: #BEB8D3">Fonctionnalités</a><a href="/fr/#download" style="color: #BEB8D3">Télécharger</a><a href="https://violetumleditor.github.io/product/" style="color: #BEB8D3">Lancer en ligne</a></nav>
+<nav aria-label="Documentation" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">DOCUMENTATION</strong><a href="/fr/docs/" style="color: #BEB8D3">Guide utilisateur</a><a href="/fr/skill-ia.html" style="color: #BEB8D3">Skill IA</a><a href="/fr/docs/online.html" style="color: #BEB8D3">Prise en main</a><a href="/fr/docs/files.html" style="color: #BEB8D3">Fichiers et stockage</a><a href="https://github.com/violetumleditor/product#how-to-compile-violets-source-code" style="color: #BEB8D3">Guide du développeur</a></nav>
+<nav aria-label="Community" style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px"><strong style="color: #FFFFFF; font-size: 13px; letter-spacing: .08em">COMMUNAUTÉ</strong><a href="https://github.com/violetumleditor/product" style="color: #BEB8D3">GitHub — code source</a><a href="https://github.com/violetumleditor/violetumleditor.github.io" style="color: #BEB8D3">GitHub — site web</a><a href="https://sourceforge.net/projects/violet/" style="color: #BEB8D3">SourceForge</a><a href="http://alexdp.free.fr/violet" style="color: #BEB8D3">Site historique</a></nav>
+</div>
+<div style="border-top: 1px solid #2B2545; padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: #8F86B0">
+<span>© Contributeurs de Violet · Publié sous licence GNU GPL</span>
+<nav aria-label="À propos du site" style="display: flex; flex-wrap: wrap; gap: 8px 20px"><a href="/fr/a-propos.html" style="color: #8F86B0">À propos</a><a href="/fr/a-propos.html#contact" style="color: #8F86B0">Contact</a><a href="/fr/confidentialite.html" style="color: #8F86B0">Confidentialité et cookies</a><a href="#" class="cmp-open" style="color: #8F86B0">Gérer les cookies</a></nav><span>Hébergé sur GitHub Pages</span>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
