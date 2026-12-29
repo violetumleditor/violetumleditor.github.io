@@ -1,0 +1,208 @@
+<!-- data-application: the application of the website this page is published on, "uml" or "home" (replaced by the build, violetproduct-web/pom.xml
+     for the website of Violet Home Editor) -->
+<html data-application="uml">
+<head>
+  <meta charset="utf-8">
+  <!-- The online editor is an application, not content: keep it out of search engines. -->
+  <meta name="robots" content="noindex">
+  <!-- Without it, mobile browsers lay the page out on a 980 px wide virtual screen. interactive-widget: the virtual
+       keyboard shrinks the page instead of covering it, so the display, and the dialog shown as a page over it,
+       keep their buttons above the keyboard (Chrome and Firefox on Android; Safari ignores it) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Violet</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden; /* utile en mode kiosque */
+      overscroll-behavior: none;
+    }
+    /* Pinned to the visible area: on mobile, 100% / 100vh include the space under the address bar,
+       so the page could scroll and hide the menu bar. 100dvh follows the address bar and rotation. */
+    body {
+      position: fixed;
+      inset: 0;
+      height: 100vh;
+      height: 100dvh;
+    }
+    /* The fingers belong to Violet: else the browser takes a two finger gesture over (pointercancel) */
+    html, body, body * { touch-action: none; }
+    /* The windows of the application are elements of the page: same colors as the menu bar of the themes */
+    html { --dialog-frame-color: #6C4EBE; }
+    html[data-theme="dark"] { --dialog-frame-color: #4B3699; }
+    .awt-title-bar {
+      background: var(--dialog-frame-color);
+      color: #FFFFFF;
+      font: 600 13px/30px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    .awt-close:hover { background: rgba(255, 255, 255, 0.2) !important; }
+    .awt-decorated {
+      border-radius: 8px;
+      box-shadow: 0 0 0 1px var(--dialog-frame-color), 0 10px 32px rgba(0, 0, 0, 0.3);
+    }
+    /* Shown from the first paint until the application displays its window (see hideStartupScreenOnFirstWindow) */
+    #startup-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 2147483000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: #FFFFFF;
+      color: #4A4458;
+      font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      transition: opacity 250ms ease-out;
+      --startup-accent: #6C4EBE;
+      --startup-track: #E8E0F8;
+    }
+    html[data-theme="dark"] #startup-screen {
+      background: #1F1D27;
+      color: #CAC4D7;
+      --startup-accent: #B69DF8;
+      --startup-track: #35304A;
+    }
+    #startup-screen.hidden { opacity: 0; pointer-events: none; }
+    #startup-screen .startup-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      background: #6C4EBE;
+      box-shadow: 0 6px 20px rgba(108, 78, 190, 0.35);
+    }
+    #startup-screen .startup-icon path { fill: #FFFFFF; }
+    #startup-screen .startup-title { font-size: 20px; font-weight: 600; letter-spacing: 0.01em; }
+    #startup-screen .startup-bar {
+      position: relative;
+      width: 200px;
+      height: 4px;
+      border-radius: 2px;
+      overflow: hidden;
+      background: var(--startup-track);
+    }
+    #startup-screen .startup-bar::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 40%;
+      border-radius: 2px;
+      background: var(--startup-accent);
+      animation: startup-progress 1.3s ease-in-out infinite;
+    }
+    @keyframes startup-progress {
+      from { left: -40%; }
+      to { left: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #startup-screen .startup-bar::before { animation: none; left: 0; width: 100%; opacity: 0.6; }
+    }
+    #startup-screen .startup-step { font-size: 13px; opacity: 0.8; min-height: 1.4em; }
+    /* Warning shown when Violet is already open in another tab of the same browser (see watchOtherTabs) */
+    #other-tab-warning {
+      position: fixed;
+      left: 50%;
+      top: calc(8px + env(safe-area-inset-top, 0px));
+      transform: translateX(-50%);
+      z-index: 2147483001;
+      max-width: min(560px, calc(100% - 24px));
+      box-sizing: border-box;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px 10px 14px;
+      border-radius: 10px;
+      background: #FFF4E5;
+      color: #5A3B00;
+      border: 1px solid #F0C27A;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+      font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    html[data-theme="dark"] #other-tab-warning {
+      background: #3A2E17;
+      color: #F6DDB0;
+      border-color: #7A5A1E;
+    }
+    #other-tab-warning button {
+      flex: none;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 2px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Language of the application: the one of the website's page it is opened from ("?lang=fr"), else the browser's -->
+  <script>
+    (function () {
+      const asked = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
+      window.violetLanguage = ["en", "fr", "de"].includes(asked) ? asked : null;
+      document.documentElement.lang = window.violetLanguage || (navigator.language || "en").slice(0, 2).toLowerCase();
+    })();
+  </script>
+  <!-- Startup screen: the page would stay blank while Violet is loading. Colored at once like the page (same rule as applyPageTheme) -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("violet.theme"); } catch (e) { }
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <div id="startup-screen" role="status" aria-live="polite">
+    <svg class="startup-icon" viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(12 12.5) scale(0.8)"><path transform="rotate(-84)" d="M2.2 0C5.050 -3.410 9.690 -4.185 11.4 0C9.690 4.185 5.050 3.410 2.2 0Z"/><path transform="rotate(-8)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/><path transform="rotate(58)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(124)" d="M2.2 0C4.450 -2.970 7.650 -3.645 9.0 0C7.650 3.645 4.450 2.970 2.2 0Z"/><path transform="rotate(188)" d="M2.2 0C5.000 -3.080 9.520 -3.780 11.2 0C9.520 3.780 5.000 3.080 2.2 0Z"/></g></svg>
+    <div class="startup-title" id="startup-title">Violet UML Editor</div>
+    <script>
+      // The application of the family this page runs: Violet Home Editor (plans of houses) on its own website, else
+      // Violet UML Editor, whose former address "?app=home" leads there
+      if (document.documentElement.dataset.application !== "home"
+          && new URLSearchParams(location.search).get("app") === "home") {
+        const parameters = new URLSearchParams(location.search);
+        parameters.delete("app");
+        location.replace("https://violethomeeditor.github.io/product/?" + parameters);
+      }
+      window.violetApplication = document.documentElement.dataset.application === "home"
+        ? { name: "Violet Home Editor", script: "violethomeeditor-" }
+        : { name: "Violet UML Editor", script: "violetumleditor-" };
+      document.getElementById("startup-title").textContent = window.violetApplication.name;
+      if (window.violetApplication.name === "Violet Home Editor") {
+        // Its icon: the flower in a house (HomeLogo)
+        const icon = document.querySelector("#startup-screen .startup-icon");
+        const flower = icon.innerHTML.replace("translate(12 12.5) scale(0.8)", "translate(12 14.4) scale(0.46)");
+        icon.innerHTML = '<g transform="translate(3.36 3.36) scale(0.72)">'
+          + '<path style="fill: none; stroke: #FFFFFF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"'
+          + ' d="M1.6 11.6L12 2.2L22.4 11.6M4.4 9.4V21.6H19.6V9.4"/>' + flower + '</g>';
+      }
+    </script>
+    <div class="startup-bar"></div>
+    <div class="startup-step" id="startup-step">Loading Violet…</div>
+    <script>
+      document.getElementById("startup-step").textContent =
+        { fr: "Chargement de Violet…", de: "Violet wird geladen…" }[document.documentElement.lang] || "Loading Violet…";
+    </script>
+  </div>
+  <!-- The launcher, the script of the application and its resources: published on a server of their own, which only gives them to
+       the official websites (src/main/cdn). For a trial on this computer they lie beside this page. -->
+  <script>
+    function showLauncherFailure() {
+      document.getElementById("startup-step").textContent = {
+        fr: "Violet n'a pas pu être chargé. Vérifiez votre connexion, puis rechargez la page.",
+        de: "Violet konnte nicht geladen werden. Prüfen Sie Ihre Verbindung und laden Sie die Seite neu."
+      }[document.documentElement.lang] || "Violet could not be loaded. Check your connection, then reload the page.";
+    }
+  </script>
+  <script type="module" src="https://violetumleditor.pages.dev/uml/loader.js" crossorigin="anonymous" onerror="showLauncherFailure()"></script>
+</body>
+</html>
