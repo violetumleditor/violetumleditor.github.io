@@ -253,6 +253,10 @@
     if (isHomeEditor) {
       Object.assign(texts, HOME_TEXTS[language] || HOME_TEXTS.en);
       document.title = texts.title;
+      const icon = document.querySelector(".icon svg");
+      const flower = icon.innerHTML.replace("translate(12 12.5) scale(0.8)", "translate(12 14.4) scale(0.46)");
+      icon.innerHTML = '<path style="fill:none;stroke:white;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"'
+        + ' d="M1.6 11.6L12 2.2L22.4 11.6M4.4 9.4V21.6H19.6V9.4"/>' + flower;
     }
     if (isLanguageAsked) {
       // Opens the editor in the same language
