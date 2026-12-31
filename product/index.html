@@ -169,8 +169,9 @@
     <div class="startup-bar"></div>
     <div class="startup-step" id="startup-step">Loading Violet…</div>
     <script>
+      const appName = document.documentElement.dataset.application === "home" ? window.violetApplication.name : "Violet";
       document.getElementById("startup-step").textContent =
-        { fr: "Chargement de Violet…", de: "Violet wird geladen…" }[document.documentElement.lang] || "Loading Violet…";
+        { fr: "Chargement de " + appName + "…", de: appName + " wird geladen…" }[document.documentElement.lang] || "Loading " + appName + "…";
     </script>
   </div>
   <!-- The launcher, the script of the application and its resources: published on a server of their own, which only gives them to
