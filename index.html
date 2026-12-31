@@ -26,7 +26,7 @@ footer{margin-top:20px;padding-bottom:38px}
 <p data-fr="Violet est un éditeur UML très facile à prendre en main et à utiliser. Il permet de tracer de beaux diagrammes, est entièrement gratuit et fonctionne sur plusieurs plateformes. Violet s’adresse aux développeurs, aux étudiants, aux enseignants et aux auteurs qui souhaitent créer rapidement des diagrammes simples.">Violet is a UML editor with these benefits: Very easy to learn and use. Draws nice-looking diagrams. Completely free. Cross-platform. Violet is intended for developers, students, teachers, and authors who need to produce simple diagrams quickly.</p>
 <section>
 <article><h2 data-fr="Sur votre ordinateur">On your computer</h2><p data-fr="Violet est gratuit et libre, distribué sous licence GNU GPL. Téléchargez l’application et ses sources sur SourceForge.">Violet is free and open source under the GNU GPL. Download the application and its source code from SourceForge.</p><a data-fr="Télécharger sur SourceForge ↓" href="https://sourceforge.net/projects/violet/files/violetumleditor/">Download on SourceForge ↓</a></article>
-<article><h2 data-fr="Dans votre navigateur">In your browser</h2><p data-fr="Le développement de Violet se poursuit activement avec Violet Diagram Editor, sa version web. Créez gratuitement 15 types de diagrammes dans votre navigateur, sans rien installer.">Violet is under active development as Violet Diagram Editor, its web version. Create 15 types of diagrams for free in your browser, with no installation required.</p><a data-fr="Ouvrir Violet Diagram Editor →" href="https://violetdiagram.com/product/">Open Violet Diagram Editor →</a></article>
+<article><h2 data-fr="Dans votre navigateur">In your browser</h2><p data-fr="Le développement de Violet se poursuit activement avec Violet Diagram Editor, sa version web. Créez gratuitement 15 types de diagrammes dans votre navigateur, sans rien installer.">Violet is under active development as Violet Diagram Editor, its web version. Create 15 types of diagrams for free in your browser, with no installation required.</p><a data-fr="Découvrir Violet Diagram Editor →" href="https://violetdiagram.com/">Discover Violet Diagram Editor →</a></article>
 </section>
 <h2 data-fr="Les six types de diagrammes UML">Six types of UML diagrams</h2>
 <section class="gallery">
@@ -105,7 +105,7 @@ footer{margin-top:20px;padding-bottom:38px}
 const lang=document.querySelector('#lang');
 function showLanguage(fr) {
  document.documentElement.lang=fr?'fr':'en';
- document.querySelector('a[href^="https://violetdiagram.com"]').href='https://violetdiagram.com/product/'+(fr?'?lang=fr':'');
+ document.querySelector('a[href^="https://violetdiagram.com"]').href='https://violetdiagram.com/'+(fr?'fr/':'');
  lang.textContent=fr?'English':'Français';
  for(const item of document.querySelectorAll('[data-fr]')){
    item.dataset.en ||= item.textContent;
